@@ -1,8 +1,11 @@
 - One concept: state value
+
 $$
 v_\pi(s) = \mathbb{E}[G_t \mid S_t = s]
 $$
+
 - One tool: Bellman equation
+
 $$
 v_\pi = r_\pi + \gamma P_\pi v_\pi
 $$
@@ -11,20 +14,22 @@ $$
 > 实际上就是描述了所有状态的状态值之间的关系。求解贝尔曼公式进而得到一个策略所对应的状态值的一个过程就叫做policy evaluation。
 
 ## Outline
+
 1. Motivating examples
-2. [[state value|State value]]
-3. [[Bellman Equation#Derivation]]
-4. [[Bellman Equation#Matrix-vector form]]
-5. [[Bellman Equation#Solve the state values]]
-6. [[action value|Action value]]
+2. [[concepts/state value|State value]]
+3. [[concepts/Bellman Equation#Derivation|Derivation]]
+4. [[concepts/Bellman Equation#Matrix-vector form|Matrix-vector form]]
+5. [[concepts/Bellman Equation#Solve the state values|Solve the state values]]
+6. [[concepts/action value|Action value]]
 7. Summary
 
 ## Motivating examples
 
 Calculating return is important to evaluate a policy.
-[[return|Return]] is the (discounted) sum of the rewards obtained along a trajectory
+[[concepts/return|Return]] is the (discounted) sum of the rewards obtained along a trajectory
 
 ![[assets/draw/bellman_equation_example.excalidraw.svg|center|300]]
+
 Let $v_i=v(s_i)$ denote the return obtained starting from $s_i\;(i=1,2,3,4)$
 $$
 \begin{align}
@@ -43,7 +48,9 @@ v_3 & = r_3 + \gamma (r_4 + \gamma r_1 + \dots) = r_3 + \gamma v_4\\
 v_4 & = r_4 + \gamma (r_1 + \gamma r_2 + \dots) = r_4 + \gamma v_1\\
 \end{align}
 $$
+
 - The returns rely on each other. Bootstrapping!
+
 Matrix-vector form:
 $$
 \underbrace{
@@ -94,15 +101,23 @@ $$
 $$
 \mathbf{v}=\mathbf{r}+\gamma\mathbf{Pv}
 $$
+
 ## Summary
 
 - State value: $v_\pi(s) = \mathbb{E}[G_t \mid S_t = s]$
 - Action value: $v_\pi(s) = \mathbb{E}[G_t \mid S_t = s, A_t=a]$
-- The Bellman equation 
-	- elementwise form:$$\begin{align}{\color{red}v_\pi(s)} &= \sum_a \pi(a\mid s) {\color{blue}q_\pi(s,a)} \\{\color{blue}q_\pi(s,a)} &= \sum_r p(r\mid s, a) r + \gamma \sum_{s'}  p(s'|s,a) {\color{red}v_\pi(s')} \\\end{align}$$
-	- matrix form: $$\begin{align}v_\pi &= \pi @ q_\pi\\q_\pi &= P_rR+\gamma P_s v_\pi \\\end{align}$$
-	- See [[action value#Matrix form|All in one]]
+- The Bellman equation
+  - elementwise form:
+    - ${\color{red}v_\pi(s)} = \sum_a \pi(a\mid s) {\color{blue}q_\pi(s,a)}$
+    - ${\color{blue}q_\pi(s,a)} = \sum_r p(r\mid s, a) r + \gamma \sum_{s'}  p(s'|s,a) {\color{red}v_\pi(s')}$
+  - matrix form:
+    - $v_\pi = \pi @ q_\pi$
+    - $q_\pi = P_rR+\gamma P_s v_\pi$
+  - See [[concepts/action value#Matrix form|All in one]]
 - Closed-form solution and iterative solution.
+
 ## Later
+
 Policy evaluation, widely used later
-next-->[[03 Bellman Optimality Equation]] 
+
+next-->[[03 Bellman Optimality Equation]]

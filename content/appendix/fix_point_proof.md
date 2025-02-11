@@ -6,7 +6,7 @@ $$
 Define the error:
 $$
 \begin{align}
-\delta_k & = v_k - v_\pi \\ 
+\delta_k & = v_k - v_\pi \\
 \Rightarrow v_k & = \delta_k + v_\pi \\
 \end{align}
 $$
@@ -21,7 +21,7 @@ Because we have $v_\pi = r_\pi + \gamma P_\pi v_\pi$, and we know that $\gamma <
 $$
 \begin{align}
 \delta_{k+1} &= \gamma P_\pi \delta_k \\
-\Rightarrow \lim_{k\rightarrow \infty } \delta_{k} &= \gamma^{k} P_\pi^{k} \delta_0 = 0 
+\Rightarrow \lim_{k\rightarrow \infty } \delta_{k} &= \gamma^{k} P_\pi^{k} \delta_0 = 0
 \end{align}
 $$
 Hence we have:
