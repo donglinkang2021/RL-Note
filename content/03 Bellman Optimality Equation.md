@@ -141,4 +141,4 @@ $$
 
 ## Later
 
-next-->[[04 Value Iteration & Policy Iteraation]]
+next-->[[04 Value Iteration & Policy Iteration]]
