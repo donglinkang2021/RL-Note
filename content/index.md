@@ -1,17 +1,17 @@
 ![[assets/Figure_chapterMap.png|center|500]]
 
 - Fundamental tools
-  - 01 Basic Concepts
-  - 02 Bellman Equation
-  - 03 Bellman Optimality Equation
+  - [[01 Basic Concepts]]
+  - [[02 Bellman Equation]]
+  - [[03 Bellman Optimality Equation]]
 - Algorithms/Methods
-  - 04 Value Iteration & Policy Iteraation
-  - 05 Monte Carlo Methods
-  - 06 Stochastic Approxmation
-  - 07 Temporal-Difference Methods
-  - 08 Value Function Methods
-  - 09 Policy Gradient Methods
-  - 10 Actor-Critic Methods
+  - [[04 Value Iteration & Policy Iteration]]
+  - [[05 Monte Carlo Methods]]
+  - [[06 Stochastic Approxmation]]
+  - [[07 Temporal-Difference Methods]]
+  - [[08 Value Function Methods]]
+  - [[09 Policy Gradient Methods]]
+  - [[10 Actor-Critic Methods]]
 
 Is this course suitable for you?
 
