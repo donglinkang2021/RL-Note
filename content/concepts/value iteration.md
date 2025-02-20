@@ -24,7 +24,7 @@ $$
 ## Algorithm
 
 $$
-\begin{align*}
+\boxed{\begin{align*}
 & \textbf{Algorithm}\;\text{Value Iteration} \\
 & \textbf{Input: } \text{Probability models } p(r|s,a) \text{ and } p(s'|s,a) \text{ for all } (s,a). \\
 & \textbf{Initialization: } \text{Initial guess } v_0. \\
@@ -38,5 +38,5 @@ $$
 0 & \text{otherwise}
 \end{cases} \quad \text{(Policy update)} \\
 & \quad v_{k+1}(s) \gets \max_{a} q_k(s,a) \quad \text{(Value update)}
-\end{align*}
+\end{align*}}
 $$

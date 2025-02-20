@@ -20,7 +20,7 @@ Given a random initial policy $\pi_0$
 ## Algorithm
 
 $$
-\begin{align*}
+\boxed{\begin{align*}
 & \textbf{Algorithm}\;\text{Policy Iteration} \\
 & \textbf{Input: } \text{Probability models } p(r|s,a) \text{ and } p(s'|s,a) \text{ for all } (s,a). \\
 & \textbf{Initialization: } \text{Initial guess } \pi_0. \\
@@ -39,5 +39,5 @@ $$
 1 & \text{if } a = a_k^*(s) \\
 0 & \text{otherwise}
 \end{cases} \quad \text{(Policy update)}
-\end{align*}
+\end{align*}}
 $$

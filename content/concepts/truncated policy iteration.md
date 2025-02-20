@@ -34,7 +34,7 @@ $$
 ## Algorithm
 
 $$
-\begin{align*}
+\boxed{\begin{align*}
 & \textbf{Algorithm}\;\text{Truncated Policy Iteration} \\
 & \textbf{Input: } \text{Probability models } p(r|s,a) \text{ and } p(s'|s,a), \text{ max iterations } j_{\text{truncate}}. \\
 & \textbf{Initialization: } \text{Initial guess } \pi_0. \\
@@ -54,7 +54,7 @@ $$
 1 & \text{if } a = a_{k}^*(s) \\
 0 & \text{otherwise}
 \end{cases} \quad \text{(Policy update)}
-\end{align*}
+\end{align*}}
 $$
 
 > [!summary] **P**olicy **I**teration&**V**alue **I**teration&**T**rucated **P**olicy **I**teration

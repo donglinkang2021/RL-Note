@@ -17,9 +17,15 @@ $$
 ## Outline
 
 1. [[concepts/MC example|Motivating example]]
-2. MC Basic
-3. MC Exploring Starts
-4. MC $\epsilon$-Greedy
+2. [[concepts/MC Basic|The simplest MC-based RL algorithm]]
+3. [[concepts/MC Exploring Starts|Use data more efficiently]]
+4. [[concepts/MC epsilon-greedy|MC without exploring starts]]
+
+## Summary
+
+- Mean estimation by the Monete Carlo methods
+- 3 MC algorithms: Basic --> Exploring Starts --> $\varepsilon$-Greedy
+- Optimality vs exploration of $\varepsilon$-Greedy
 
 ## Later
 
