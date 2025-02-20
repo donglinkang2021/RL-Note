@@ -32,21 +32,21 @@ Calculating return is important to evaluate a policy.
 
 Let $v_i=v(s_i)$ denote the return obtained starting from $s_i\;(i=1,2,3,4)$
 $$
-\begin{align}
+\begin{align*}
 v_1 & = r_1 + \gamma r_2 + \gamma^2 r_3 + \dots \\
 v_2 & = r_2 + \gamma r_3 + \gamma^2 r_4 + \dots \\
 v_3 & = r_3 + \gamma r_4 + \gamma^2 r_1 + \dots \\
 v_4 & = r_4 + \gamma r_1 + \gamma^2 r_2 + \dots \\
-\end{align}
+\end{align*}
 $$
 Note that we can write it in this method:
 $$
-\begin{align}
+\begin{align*}
 v_1 & = r_1 + \gamma (r_2 + \gamma r_3 + \dots) = r_1 + \gamma v_2\\
 v_2 & = r_2 + \gamma (r_3 + \gamma r_4 + \dots) = r_2 + \gamma v_3\\
 v_3 & = r_3 + \gamma (r_4 + \gamma r_1 + \dots) = r_3 + \gamma v_4\\
 v_4 & = r_4 + \gamma (r_1 + \gamma r_2 + \dots) = r_4 + \gamma v_1\\
-\end{align}
+\end{align*}
 $$
 
 - The returns rely on each other. Bootstrapping!

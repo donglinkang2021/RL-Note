@@ -18,10 +18,10 @@ Reward probability ^cf5875
 - Intuition: At state $s_1$, take action $\color{green}a_1$, the reward is -1
 - Math:
   $$
-  \begin{align}
+  \begin{align*}
   p(r=-1 \mid s_1, a_1) & = 1 \\
   p(r\neq-1 \mid s_1, a_1) & = 0
-  \end{align}
+  \end{align*}
   $$
 - remarks:
   - here is a deterministic case, reward transition could be stochastic

@@ -1,35 +1,35 @@
 > Proof of Expectation and Variance of Sample Mean
 
 $$
-\begin{align}
+\begin{align*}
 \mathbb{E}(\bar{x}) &= \mathbb{E}(X) \\
 \mathrm{Var}(\bar{x}) &= \frac{\mathrm{Var}(X)}{N}
-\end{align}
+\end{align*}
 $$
 
 For the first equation (Expectation of the sample mean):
 
 $$
-\begin{align}
+\begin{align*}
 \mathbb{E}(\bar{x})
 &= \mathbb{E}\left(\frac{1}{N}\sum_{j=1}^{N}x_j\right) \quad &&\text{(Definition of sample mean)} \\
 &= \frac{1}{N}\sum_{j=1}^{N}\mathbb{E}(x_j) \quad &&\text{(Linearity of expectation)} \\
 &= \frac{1}{N}\sum_{j=1}^{N}\mathbb{E}(X) \quad &&\text{(Identically distributed: } \mathbb{E}(x_j) = \mathbb{E}(X) \text{)} \\
 &= \frac{1}{N} \cdot N\mathbb{E}(X) \quad &&\text{(Summing } N \text{ identical terms)} \\
 &= \mathbb{E}(X) \quad &&\text{(Simplification)}
-\end{align}
+\end{align*}
 $$
 
 For the second equation (Variance of the sample mean):
 $$
-\begin{align}
+\begin{align*}
 \mathrm{Var}(\bar{x})
 &= \mathrm{Var}\left(\frac{1}{N}\sum_{j=1}^{N}x_j\right) \quad &&\text{(Definition of sample mean)} \\
 &= \frac{1}{N^2}\sum_{j=1}^{N}\mathrm{Var}(x_j) \quad &&\text{({\color{blue}Independence} + } {\color{red}\mathrm{Var}(aX) = a^2\mathrm{Var}(X)}\text{)} \\
 &= \frac{1}{N^2}\sum_{j=1}^{N}\mathrm{Var}(X) \quad &&\text{(Identically distributed: } \mathrm{Var}(x_j) = \mathrm{Var}(X)\text{)} \\
 &= \frac{1}{N^2} \cdot N\mathrm{Var}(X) \quad &&\text{(Summing } N \text{ identical terms)} \\
 &= \frac{\mathrm{Var}(X)}{N} \quad &&\text{(Simplification)}
-\end{align}
+\end{align*}
 $$
 
 **Key Notes:**

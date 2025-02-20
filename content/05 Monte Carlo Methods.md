@@ -29,4 +29,5 @@ $$
 
 ## Later
 
-non-incremental to incremental --> [[07 Temporal-Difference Methods]]
+- preliminiary of TD --> [[06 Stochastic Approxmation]]
+- non-incremental to incremental --> [[07 Temporal-Difference Methods]]

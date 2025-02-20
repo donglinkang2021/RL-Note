@@ -2,14 +2,15 @@
 
 Bellman optimality equation (elementwise form):
 $$
-\begin{align}
-v(s) 
+\begin{align*}
+v(s)
 & = {\color{blue}\max_\pi} \sum_a {\color{blue}\pi(a\mid s)} 
 \left[\sum_r p(r\mid s, a) r + \gamma \sum_{s'}  p(s'\mid s,a) v(s')\right]
 \quad \forall s \in \mathcal{S} \\
 & = {\color{blue}\max_\pi} \sum_a {\color{blue}\pi(a\mid s)} q(s,a)\quad \forall s \in \mathcal{S} \\
-\end{align}
+\end{align*}
 $$
+
 - $p(r\mid s, a),p(s^\prime\mid s, a)$ are known
 - $v(s),v(s')$ to be calculated
 - $\pi(a\mid s)$ unknown to be optimized
@@ -28,11 +29,11 @@ $$
 
 > [!hint] 矩阵形式
 > $$
-> \begin{align}
+> \begin{align*}
 > v &= \max_\pi (r_\pi + \gamma P_\pi v) \\
 > &= \max_\pi \pi @ (P_r R + \gamma P_s v) \\
 > &= \max_\pi \pi @ q \\
-> \end{align}
+> \end{align*}
 > $$
 
 questions:
@@ -55,10 +56,10 @@ $$
 where the optimality is achieved when
 $$
 \pi(a\mid s) = \left\{
-\begin{align}
+\begin{align*}
 1\quad & a = a^* \\
 0\quad & a\neq a^*
-\end{align}
+\end{align*}
 \right.
 $$
 where $a^*=\mathrm{argmax}_a q(s,a)$.
@@ -129,10 +130,10 @@ Greedy Optimal Policy
 $$
 \pi^*(a\mid s)=
 \left\{
-\begin{align}
+\begin{align*}
 1 \quad &a = a^*(s)\\
 0 \quad &a\neq a^*(s)
-\end{align}
+\end{align*}
 \right.\quad \forall s \in \mathcal{S}
 $$
 where
@@ -141,7 +142,7 @@ where
 - $q^* = P_r R + \gamma P_s v^*$
 
 $$
-\begin{align}
+\begin{align*}
 \pi^*(s) = \arg \max_\pi
 \sum_a \pi(a \mid s)
 \underbrace{
@@ -153,6 +154,6 @@ p(r\mid s,a)r
 p(s'\mid s,a)v^*(s')
 \right)
 }_{q^*(s,a)}
-\end{align}
+\end{align*}
 $$
 > `policy_star = action_star.one_hot()`

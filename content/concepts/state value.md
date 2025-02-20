@@ -58,28 +58,28 @@ remarks:
 ![[assets/draw/state_value_example.excalidraw.svg|center]]
 
 $$
-\begin{align}
+\begin{align*}
 v_{\pi_1}(s_1) & = \color{orange}0 + \gamma 1 + \gamma^2 1 + \cdots, \\
 & = \color{orange}0 + \gamma(1+\gamma+\gamma^2+\cdots),\\
 & = \color{orange}\frac{\gamma}{1-\gamma}.
-\end{align}
+\end{align*}
 $$
 $$
-\begin{align}
+\begin{align*}
 v_{\pi_2}(s_1) & = \color{blue}-1 + \gamma 1 + \gamma^2 1 + \cdots, \\
 & = \color{blue}-1 + \gamma(1+\gamma+\gamma^2+\cdots), \\
 & = \color{blue}-1 + \frac{\gamma}{1-\gamma}.
-\end{align}
+\end{align*}
 $$
 $$
-\begin{align}
+\begin{align*}
 v_{\pi_3}(s_1)
 & = 0.5{\color{orange}(0 + \gamma 1 + \gamma^2 1 + \cdots)} +
 0.5{\color{blue}(-1 + \gamma 1 + \gamma^2 1 + \cdots)}, \\
 & = 0.5{\color{orange}(\frac{\gamma}{1-\gamma})} +
 0.5{\color{blue}(-1+\frac{\gamma}{1-\gamma})}, \\
 & = -0.5 + \frac{\gamma}{1-\gamma}.
-\end{align}
+\end{align*}
 $$
 > [!NOTE] 小小说明
 > 上面三幅图中$p(r\mid s,a),p(s'\mid s,a)$都是determinisitc的，policy1和policy2也都是确定性的，只有policy3是stochastic的，我们用颜色区分出每条trajectory以及对应的discounted return求解过程，最后可以看到$v_{\pi_1}(s_1) > v_{\pi_3}(s_1) > v_{\pi_2}(s_1)$，这样同样可以说明policy1是最优的，policy3次之、policy2最次，这与我们从图中的直观感觉是一致的。

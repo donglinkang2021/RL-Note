@@ -10,14 +10,14 @@ $$
 
 See the elementwise form of the policy improvement step:
 $$
-\begin{align}
+\begin{align*}
 \pi_{k+1}(s) &= \arg\max_\pi \sum_a \pi(a|s) \left[
 \sum_r p(r|s,a) r
 +
 \gamma \sum_{s'} p(s'|s,a) v_{\pi_k}(s')
 \right] \\
 &= \arg\max_\pi \sum_a \pi(a|s) {\color{red}q_{\pi_k}(s,a)}, \quad s \in \mathcal{S}
-\end{align}
+\end{align*}
 $$
 
 > [!faq] 为什么我们这里不太关注policy evaluation而是policy improvement

@@ -29,7 +29,7 @@ $$
 ## Analyzing optimal policies
 
 $$
-\begin{align}
+\begin{align*}
 {\color{blue}
 v(s)
 }
@@ -61,7 +61,7 @@ v(s')
 }
 \right)
 }_{\color{blue}q(s,a)}, \quad \forall s\in\mathcal{S}
-\end{align}
+\end{align*}
 $$
 
 - Known
@@ -91,7 +91,7 @@ Bellman optimality equation:
 - Elementwise form:
 
 $$
-\begin{align}
+\begin{align*}
 {\color{blue}
 v(s)
 }
@@ -123,7 +123,7 @@ v(s')
 }
 \right)
 }_{\color{blue}q(s,a)}, \quad \forall s\in\mathcal{S}
-\end{align}
+\end{align*}
 $$
 
 - Matrix-vector form:

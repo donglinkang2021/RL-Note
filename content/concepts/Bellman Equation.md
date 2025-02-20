@@ -11,17 +11,17 @@ $$
 The return $G_t$ can be written as:
 
 $$
-\begin{align}
+\begin{align*}
 G_t & = R_{t+1} + \gamma R_{t+2} + \gamma^2 R_{t+3} + \dots, \\
 & = R_{t+1} + \gamma (R_{t+2} + \gamma R_{t+3} + \dots), \\
 & = R_{t+1} + \gamma G_{t+1}
-\end{align}
+\end{align*}
 $$
 
 Then state value will be:
 
 $$
-\begin{align}
+\begin{align*}
 v_\pi(s) &= \mathbb{E}[G_t\mid S_t=s], \\
 &= \mathbb{E}[R_{t+1} + \gamma G_{t+1} \mid S_t=s], \\
 &=
@@ -32,7 +32,7 @@ v_\pi(s) &= \mathbb{E}[G_t\mid S_t=s], \\
 {\color{red}
 \mathbb{E}[G_{t+1}\mid S_t=s]
 }
-\end{align}
+\end{align*}
 $$
 
 - the $\color{blue}\mathbb{E}$ is the mean of immediate rewards
@@ -40,7 +40,7 @@ $$
 
 First we calculate the first term $\color{blue}\mathbb{E}$:
 $$
-\begin{align}
+\begin{align*}
 {\color{blue}
 \mathbb{E}[R_{t+1}\mid S_t=s]
 }
@@ -51,14 +51,14 @@ $$
 \pi(a\mid s)
 {\color{orange}\sum_r p(r\mid s, a) r}
 
-\end{align}
+\end{align*}
 $$
 
 - the $\color{orange}\mathbb{E}$ consider all the reward $r$ it will get when take such action $a$ at state $s$
 
 Then we calculate the second term $\color{red}\mathbb{E}$: ^08601a
 $$
-\begin{align}
+\begin{align*}
 {\color{red}
 \mathbb{E}[G_{t+1}\mid S_t=s]
 }
@@ -69,17 +69,17 @@ $$
 & = \sum_{s'} {\color{orange}\sum_a \pi(a\mid s) p(s'|s,a) }  {\color{red}v_\pi(s')}, \\
 & = \sum_{s'} {\color{blue}\sum_a \pi(a\mid s)} p(s'|s,a)   {\color{red}v_\pi(s')}, \\
 & = {\color{blue}\sum_a \pi(a\mid s)} \sum_{s'}  p(s'|s,a)   {\color{red}v_\pi(s')}. \\
-\end{align}
+\end{align*}
 $$
 
 - the $\color{green}\mathbb{E}$ consider the markov memoryless property here
 - the ${\color{orange}p(s'|s)}$ consider all the case of action here, so it can expand like this
-- the ${\color{blue}\sum_a \pi(a\mid s)}$ is inrelevant with $\sum_{s'}$ so we exchange their order here 
+- the ${\color{blue}\sum_a \pi(a\mid s)}$ is inrelevant with $\sum_{s'}$ so we exchange their order here
 
 Therefore we have: ^65d540
 
 $$
-\begin{align}
+\begin{align*}
 {\color{purple}v_\pi(s)}
 &=
 {\color{blue}
@@ -101,7 +101,7 @@ $$
 }, \\
 &=
 \sum_a {\color{violet}\pi(a\mid s)} \left[\sum_r p(r\mid s, a) r + \gamma \sum_{s'}  p(s'|s,a) {\color{purple}v_\pi(s')}  \right], \forall s\in \mathcal{S}.
-\end{align}
+\end{align*}
 $$
 
 - ${\color{purple}v_\pi(s)}$ and ${\color{purple}v_\pi(s')}$ are state values to be caculated. Bootstrapping!
@@ -118,29 +118,29 @@ $$
 - solve the state values
 
 $$
-\begin{align}
+\begin{align*}
 v_\pi(s_1) &= 0.5 {\color{blue}[-1 + \gamma v_\pi(s_2)]} + 0.5{\color{orange}[0 + \gamma v_\pi(s_3)]}\\
 v_\pi(s_2) &= 1 + \gamma v_\pi(s_4) \\
 v_\pi(s_3) &= 1 + \gamma v_\pi(s_4) \\
 v_\pi(s_4) &= 1 + \gamma v_\pi(s_4)
-\end{align}
+\end{align*}
 $$
 
 Solve the above quations from the last to the first:
 $$
-\begin{align}
+\begin{align*}
 v_\pi(s_4) &= \frac{1}{1-\gamma} \\
 v_\pi(s_3) &= \frac{1}{1-\gamma} \\
 v_\pi(s_2) &= \frac{1}{1-\gamma} \\
 v_\pi(s_1) &= -0.5 + \frac{\gamma}{1-\gamma}\\
-\end{align}
+\end{align*}
 $$
 
 ## Matrix-vector form
 
 Recall that:
 $$
-\begin{align}
+\begin{align*}
 {\color{purple}v_\pi(s)}
 &=
 \sum_a \pi(a\mid s) \left[\sum_r p(r\mid s, a) r + \gamma \sum_{s'}  p(s'|s,a) v_\pi(s') \right], \\
@@ -163,14 +163,14 @@ r_\pi(s)
 {\color{red}
 \sum_{s'} p(s'|s) v_\pi(s')
 }. \\
-\end{align}
+\end{align*}
 $$
 
 - ${\color{blue}r_\pi(s)}={\color{blue}\mathbb{E}[R_{t+1}\mid S_t=s]}$
 - the second <font color=red>term</font> of this formula recalls the third line of [[Bellman Equation#^08601a|this derivation]]
 
 > [!NOTE] Bellman Equation拆解成三条式子来记忆
-> $$\begin{align}{\color{purple}v_\pi(s)} & = r_\pi(s)+\gamma\sum_{s'}p(s'|s) {\color{purple}v_\pi(s')} \\r_{\pi}(s)&\triangleq\sum_{a}\pi(a|s)\sum_{r}p(r|s,a)r \\p_{\pi}(s^{^{\prime}}|s)&\triangleq\sum_{a}\pi(a|s)p(s^{^{\prime}}|s,a)\end{align}$$
+> $$\begin{align*}{\color{purple}v_\pi(s)} & = r_\pi(s)+\gamma\sum_{s'}p(s'|s) {\color{purple}v_\pi(s')} \\r_{\pi}(s)&\triangleq\sum_{a}\pi(a|s)\sum_{r}p(r|s,a)r \\p_{\pi}(s^{^{\prime}}|s)&\triangleq\sum_{a}\pi(a|s)p(s^{^{\prime}}|s,a)\end{align*}$$
 
 Matrix form:
 $$

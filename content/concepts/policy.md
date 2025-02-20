@@ -9,10 +9,10 @@ $\color{blue}\text{Policy}$: At state $s$, the probability to choose action $a$ 
 **Math representation**: using conditional probability
 Deterministic policy at state $s_1$
 $$
-\begin{align}
+\begin{align*}
 \pi(a_2 \mid s_1) & = 1 \\
 \pi(a_i \mid s_1) & = 0, \forall i\neq2
-\end{align}
+\end{align*}
 $$
 
 - $\sum_{i=1}^5\pi(a_i \mid s_1) =1$
@@ -21,10 +21,10 @@ $$
 
 Stochastic policy at state $s_1$
 $$
-\begin{align}
+\begin{align*}
 \pi(a_2 \mid s_1) & = \pi(a_3 \mid s_1) = 0.5 \\
 \pi(a_i \mid s_1) & = 0, \forall i\neq2,3
-\end{align}
+\end{align*}
 $$
 
 > [!NOTE] 如何在编程中表示policy

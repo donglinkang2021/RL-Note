@@ -25,10 +25,10 @@ Value iteration: start from $v_0$
 PE=policy evaluation, PI=policy improvement, PU=policy update, VU=value update
 
 $$
-\begin{align}
+\begin{align*}
 &\text{Policy iteration:}\pi_0\xrightarrow{PE}v_{\pi_0}\xrightarrow{PI}\pi_1\xrightarrow{PE}v_{\pi_1}\xrightarrow{PI}\pi_2\xrightarrow{PE}v_{\pi_2}\xrightarrow{PI}\ldots \\
 &\text{Value iteration:}\quad\quad\quad\;\,u_0\xrightarrow{PU}\pi_1^{\prime}\xrightarrow{VU}u_1\xrightarrow{PU}\pi_2^{\prime}\xrightarrow{VU}u_2\xrightarrow{PU}\ldots
-\end{align}
+\end{align*}
 $$
 
 ## Algorithm

@@ -17,11 +17,11 @@ $$
 
 then by definition
 $$
-\begin{align}
+\begin{align*}
 \mathbb{E}(X)
 & = \sum_{x} x\cdot p(X=x) \\
 & = 1\cdot p(X = 1)+(-1)\cdot p(X = -1) = 0
-\end{align}
+\end{align*}
 $$
 
 > [!faq] distribution怎么才能知道呢
@@ -47,10 +47,10 @@ this is the idea of $\color{blue}{\text{Monte Carlo}}$ estimation
 
 For a random variable $X$, suppose $\{x_j\}_{j=1}^{N}$ is some i.i.d. samples from $X$, then let $\bar{x} = \frac{1}{N}\sum_{j=1}^{N}x_j$ be the average of the samples, then
 $$
-\begin{align}
+\begin{align*}
 \mathbb{E}(\bar{x}) &= \mathbb{E}(X) \\
 \mathrm{Var}(\bar{x}) &= \frac{\mathrm{Var}(X)}{N}
-\end{align}
+\end{align*}
 $$
 
 - For detail, see [[appendix/expectation_variance_proof|Proof]]

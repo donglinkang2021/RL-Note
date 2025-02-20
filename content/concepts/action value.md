@@ -13,7 +13,7 @@ Recalls that:
 $$
 \underbrace{
 \mathbb{E}[G_t \mid S_t = s]
-}_{v_\pi(s)} = \sum_a 
+}_{v_\pi(s)} = \sum_a
 \underbrace{
 \mathbb{E}[G_t \mid S_t = s, A_t = a]
 }_{q_\pi(s,a)} \pi(a\mid s)
@@ -37,18 +37,18 @@ v_\pi = \pi @ (P_r R + \gamma P_s v_\pi)\\
 $$
 Two sides of the coin:
 $$
-\begin{align}
+\begin{align*}
 q_\pi &= P_rR+\gamma P_s v_\pi \\
 v_\pi &= \pi @ q_\pi
-\end{align}
+\end{align*}
 $$
 Three basic formula we got during the derivation of state value:
 $$
-\begin{align}
+\begin{align*}
 v_\pi & = r_\pi + \gamma P_\pi v_\pi\\
 r_\pi & = \pi @ P_r R\\
 P_\pi & = \pi @ P_s \\
-\end{align}
+\end{align*}
 $$
 
 > [!hint] 一些有意思的地方

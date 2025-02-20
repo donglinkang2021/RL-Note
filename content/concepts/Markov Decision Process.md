@@ -2,7 +2,7 @@ Key elements of MDP
 
 - Sets(3个集合):
   - [[state|State]]: the set of states $\mathcal{S}$
-  - [[action|Action]]: the set of actions $\mathcal{A}(s)$ is associated for state $s \in \mathcal{S}$, 
+  - [[action|Action]]: the set of actions $\mathcal{A}(s)$ is associated for state $s \in \mathcal{S}$
   - [[reward|Reward]]: the set of rewards $\mathcal{R}(s,a)$
 - Probability distribution(两个分布):
   - [[state transition#^9591ea|state transition probability]]: $p(s'\mid s, a)$
@@ -11,10 +11,10 @@ Key elements of MDP
 - Markov property: memoryless property
 
 $$
-\begin{align}
+\begin{align*}
 p(s_{t+1} \mid a_{t+1},s_t,\dots,a_1,s_0) & = p(s_{t+1} \mid a_{t+1},s_t) \\
 p(r_{t+1} \mid a_{t+1},s_t,\dots,a_1,s_0) & = p(r_{t+1} \mid a_{t+1},s_t)
-\end{align}
+\end{align*}
 $$
 
 > [!question] 为什么要写成$\mathcal{A}(s)$

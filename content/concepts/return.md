@@ -47,7 +47,7 @@ $$
 $$
 return diverge! so we need a discount rate $\gamma$ to calculate the discounted return:
 $$
-\begin{align}
+\begin{align*}
 \text{discounted return} & = 0
 + \gamma 0
 + \gamma^2 0
@@ -61,7 +61,7 @@ $$
 + \dots
 ) \\
 & = \gamma^3 / (1-\gamma)
-\end{align}
+\end{align*}
 $$
 
 > [!NOTE] 补充证明：$\frac{1}{1-\gamma}$[[appendix/gamma|数列求和求极限]]（高等数学知识）

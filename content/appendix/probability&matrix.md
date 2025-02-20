@@ -1,21 +1,21 @@
 > [!tldr] 三条公式
 > $$
-> \begin{align}
+> \begin{align*}
 > v_\pi & = r_\pi + \gamma P_\pi v_\pi\\
 > r_\pi & = \pi @ P_r R\\
 > P_\pi & = \pi @ P_s
-> \end{align}
+> \end{align*}
 > $$
 > 将概率论和线性代数统一起来
 
 对于下面的Bellman Equation，实际上每个概率我们都可以写成matrix form.
 
 $$
-\begin{align}
+\begin{align*}
 {\color{purple}v_\pi(s)} & = r_\pi(s)+\gamma\sum_{s'}p(s'|s) {\color{purple}v_\pi(s')} \\
 r_{\pi}(s)&\triangleq\sum_{a}\pi(a|s)\sum_{r}p(r|s,a)r \\
 p_{\pi}(s^{^{\prime}}|s)&\triangleq\sum_{a}\pi(a|s)p(s^{^{\prime}}|s,a)
-\end{align}
+\end{align*}
 $$
 我们分两种情况考虑，一种是普通的probability，另外一种则是条件概率 conditional probability，对于前者：
 
@@ -62,10 +62,10 @@ where $\text{input}\in\mathbb{R}^n$ and $\text{output}\in\mathbb{R}^m$, and we h
 
 那么我们接下来把剩下两条公式也写成matrix-form
 $$
-\begin{align}
+\begin{align*}
 r_\pi &= \pi @ P_r R \\
 P_\pi &= \pi @ P_s
-\end{align}
+\end{align*}
 $$
 where
 

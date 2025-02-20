@@ -19,7 +19,7 @@
 - Value iteration: iterative algorithm solving BOE given an initial value ($v_0$)
 
 $$
-v_{k+1} = \max_\pi (r_\pi + \gamma P_\pi v_k) 
+v_{k+1} = \max_\pi (r_\pi + \gamma P_\pi v_k)
 \Leftrightarrow
 \begin{cases}
 \text{Policy update:} &\pi_{k+1} = \arg\max_\pi (r_\pi + \gamma P_\pi v_k) \\
@@ -38,12 +38,12 @@ $$
 
 - Truncated policy iteration: a mix of value and policy iteration
 
-
 > [!NOTE] 一些想法
+>
 > 1. 随着策略迭代的过程，其实是先靠近目标状态的策略开始变好，离目标状态远一点的策略后变好；
 > 2. 直观的用走迷宫的例子去说明价值迭代和策略迭代：
-> 	1. 价值迭代就是人想一步(policy update)走一步(value update)，然后看着迷宫上的value再想再下
-> 	2. 策略迭代就是先从随便一个迷宫value来评估自己的策略会最终导致什么样的局面（policy evaluation），根据最终局面的看哪个方法好用哪个（policy improvement）
+>     - 价值迭代就是人想一步(policy update)走一步(value update)，然后看着迷宫上的value再想再下
+>     - 策略迭代就是先从随便一个迷宫value来评估自己的策略会最终导致什么样的局面（policy evaluation），根据最终局面的看哪个方法好用哪个（policy improvement）
 
 ## Later
 

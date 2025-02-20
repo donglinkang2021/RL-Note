@@ -5,24 +5,24 @@ $$
 ------
 Define the error:
 $$
-\begin{align}
+\begin{align*}
 \delta_k & = v_k - v_\pi \\
 \Rightarrow v_k & = \delta_k + v_\pi \\
-\end{align}
+\end{align*}
 $$
 Such that:
 $$
-\begin{align}
+\begin{align*}
 v_{k+1} & = r_\pi + \gamma P_\pi v_k \\
 \Rightarrow\delta_{k+1} + v_\pi &= r_\pi + \gamma P_\pi (\delta_k + v_\pi) \\
-\end{align}
+\end{align*}
 $$
 Because we have $v_\pi = r_\pi + \gamma P_\pi v_\pi$, and we know that $\gamma < 1, [P_\pi]_{ij}<1$
 $$
-\begin{align}
+\begin{align*}
 \delta_{k+1} &= \gamma P_\pi \delta_k \\
 \Rightarrow \lim_{k\rightarrow \infty } \delta_{k} &= \gamma^{k} P_\pi^{k} \delta_0 = 0
-\end{align}
+\end{align*}
 $$
 Hence we have:
 $$

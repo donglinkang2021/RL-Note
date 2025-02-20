@@ -20,12 +20,12 @@ Consider the first case later, which is more general and challenging.
 State transition probability ^9591ea
 
 - Intuition: At state $s_1$, if we choose action $\color{blue}a_2$, the next state is $s_2$
-- Math: 
+- Math:
   $$
-  \begin{align}
+  \begin{align*}
   p(s_2 \mid s_1, a_2) & = 1 \\
   p(s_i \mid s_1, a_2) & = 0, \forall i\neq2
-  \end{align}
+  \end{align*}
   $$
 - the case is **determinisitic**, the state transition could be **stochastic**
 - also we can use `dict` to describe it in python
