@@ -15,6 +15,17 @@
 2. [[concepts/Robbins-Monro algorithm|Robbins-Monro algorithm]]
 3. [[concepts/Stochastic Gradient Descent|Stochastic Gradient Descent]]
 
+## Summary
+
+- Mean estimation: compute $\mathbb{E}[X]$ using $x_k$
+  - $w_{k+1} = w_k + \alpha_k (x_k - w_k)$
+- RM algorithm: solve $g(w) = 0$ using $\tilde{g}(w_k,\eta_k)$
+  - $w_{k+1} = w_k - \alpha_k \tilde{g}(w_k,\eta_k)$
+- SGD algorithm: minimize $J(w) = \mathbb{E}[f(w, X)]$ using $\{\nabla f(w_k, x_k)\}$
+  - $w_{k+1} = w_k - \alpha_k \nabla f(w_k, x_k)$
+- [[07 Temporal-Difference Methods|temporal-difference learning algorithms]] can be viewed as stochastic approximation algorithms and hence have similar expressions
+- They are important optimization techniques that can be applied to many other fields
+
 ## Later
 
 Incremental manner and SGD, widely used later

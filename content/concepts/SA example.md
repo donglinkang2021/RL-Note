@@ -23,26 +23,26 @@ New question: how to calculate the mean $\bar{x}$?
 
 ## Incremental mean estimation
 
-Suppose $w_{k}$ is the average of the first $k$ samples
+Suppose $w_{k+1}$ is the average of the first $k$ samples
 
 $$
-w_{k} = \frac{1}{k} \sum_{i=1}^{k}x_i, \quad k=1,2,\ldots
+w_{k+1} = \frac{1}{k} \sum_{i=1}^{k}x_i, \quad k=1,2,\ldots
 $$
 
 hence
 
 $$
-w_{k-1} = \frac{1}{k-1}\sum_{i=1}^{k-1}x_i, \quad k=2,3,\ldots
+w_{k} = \frac{1}{k-1}\sum_{i=1}^{k-1}x_i, \quad k=2,3,\ldots
 $$
 
-Then we can express $w_{k}$ in terms of $w_{k-1}$ and $x_k$
+Then we can express $w_{k+1}$ in terms of $w_{k}$ and $x_k$
 
 $$
 \begin{align*}
-w_{k} &= \frac{1}{k} \sum_{i=1}^{k}x_i \\
+w_{k+1} &= \frac{1}{k} \sum_{i=1}^{k}x_i \\
 &= \frac{1}{k} \left( x_k + \sum_{i=1}^{k-1}x_i \right) \\
-&= \frac{1}{k} \left( x_k + (k-1)w_{k-1} \right) \\
-&= w_{k-1} - \frac{1}{k}(w_{k-1} - x_k)
+&= \frac{1}{k} \left( x_k + (k-1)w_{k} \right) \\
+&= w_{k} - \frac{1}{k}(w_{k} - x_k)
 \end{align*}
 $$
 
@@ -50,25 +50,21 @@ Verification:
 
 $$
 \begin{align*}
-w_1 &= x_1 \\
-w_2 &= w_1 - \frac{1}{2}(w_1 - x_2) = \frac{1}{2}(x_1 + x_2) \\
-w_3 &= w_2 - \frac{1}{3}(w_2 - x_3) = \frac{1}{3}(x_1 + x_2 + x_3) \\
+w_2 &= x_1 \\
+w_3 &= w_2 - \frac{1}{2}(w_2 - x_2) = \frac{1}{2}(x_1 + x_2) \\
+w_4 &= w_3 - \frac{1}{3}(w_3 - x_3) = \frac{1}{3}(x_1 + x_2 + x_3) \\
 \vdots \\
-w_k &= \frac{1}{k}\sum_{i=1}^{k}x_i
+w_{k+1} &= \frac{1}{k}\sum_{i=1}^{k}x_i
 \end{align*}
 $$
-
-> [!NOTE] 注意
-> 这里自己改了一下$w_k$的定义，和原视频所讲有细微差别（等价于赵老师课上的$w_{k+1}$）
 
 Remarks:
 
 $$
 \begin{align*}
-w_{k} &= w_{k-1} - \frac{1}{k}(w_{k-1} - x_k) \\
-&= (1-\frac{1}{k})w_{k-1} + \frac{1}{k}x_k
+w_{k+1} &= w_{k} - \frac{1}{k}(w_{k} - x_k) \\
+&= (1-\frac{1}{k})w_{k} + \frac{1}{k}x_k
 \end{align*}
-
 $$
 
 - mean estimate can be obtained immediately once a sample is received
@@ -78,14 +74,14 @@ A more general form(also known as exponential moving average, EMA, used to estim
 
 $$
 \begin{align*}
-w_{k} &= w_{k-1} - {\color{red}\alpha_k}(w_{k-1}-x_k) \\
-&= {\color{red}\alpha_k} x_k + (1-{\color{red}\alpha_k})w_{k-1}
+w_{k+1} &= w_{k} - {\color{red}\alpha_k}(w_{k}-x_k) \\
+&= {\color{red}\alpha_k} x_k + (1-{\color{red}\alpha_k})w_{k}
 \end{align*}
 $$
 
 - where $\frac{1}{k}$ is replaced by $\color{red}\alpha_k$
 - if $\{\alpha_k\}$ satisify some mild conditions, then $\lim_{k\to\infty}w_k = \mathbb{E}[X]$
-- this algorithm is a special SA algorithm, and also a special [[concepts/Stochastic Gradient Descent|SGD]] algorithm
+- this algorithm is a special SA algorithm, and also a special [[Stochastic Gradient Descent|SGD]] algorithm
 - in the next lecture, we will see [[07 Temporal-Difference Methods|TD]] have simliar (but more complex) form
 
 > [!NOTE] EMA和SGD的相似性
