@@ -16,7 +16,6 @@ $$
 
 ## Outline
 
-- Motivating examples
 - [[concepts/optimal policy|Optimal policy]]
 - [[concepts/Bellman Optimality Equation#Introduction|BOE: Introduction]]
 - [[concepts/Bellman Optimality Equation#Maximization on the right-hand side|BOE: Maximization on the right-hand side]]
@@ -24,7 +23,8 @@ $$
 - [[appendix/contraction_mapping_theorem|Contraction mapping theorem]]
 - [[concepts/Bellman Optimality Equation#Solution|BOE: Solution]]
 - [[concepts/Bellman Optimality Equation#Optimality|BOE: Optimality]]
-- Analyzing optimal policies
+- [[#Analyzing optimal policies]]
+- [[#Summary]]
 
 ## Analyzing optimal policies
 

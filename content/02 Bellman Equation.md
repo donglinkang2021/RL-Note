@@ -15,13 +15,13 @@ $$
 
 ## Outline
 
-1. Motivating examples
+1. [[#Motivating examples]]
 2. [[concepts/state value|State value]]
 3. [[concepts/Bellman Equation#Derivation|Derivation]]
 4. [[concepts/Bellman Equation#Matrix-vector form|Matrix-vector form]]
 5. [[concepts/Bellman Equation#Solve the state values|Solve the state values]]
 6. [[concepts/action value|Action value]]
-7. Summary
+7. [[#Summary]]
 
 ## Motivating examples
 

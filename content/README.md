@@ -7,12 +7,13 @@
 
 ## Todo
 
-- [ ] 计划先对强化学习的各个概念打磨清楚（通过赵老师这门课）
+- [ ] 计划先对强化学习的各个概念打磨清楚（通过赵老师这门课为主，不懂的看Sutton圣经）
 - [ ] 以后遇到前沿的文章内容再一步一步考虑怎么加进来
 - [ ] 不断迭代这个项目 作为这个方向自己的一些理论理解
 
 ## References
 
 - [【强化学习的数学原理】课程：从零开始到透彻理解（完结）_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1sd4y167NS)
+- [Sutton, Barto - 2020 - Reinforcement Learning An Introduction](http://incompleteideas.net/book/RLbook2020.pdf)
 
 next-->[[index]]

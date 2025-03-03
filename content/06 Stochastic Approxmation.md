@@ -23,7 +23,7 @@
   - $w_{k+1} = w_k - \alpha_k \tilde{g}(w_k,\eta_k)$
 - SGD algorithm: minimize $J(w) = \mathbb{E}[f(w, X)]$ using $\{\nabla f(w_k, x_k)\}$
   - $w_{k+1} = w_k - \alpha_k \nabla f(w_k, x_k)$
-- [[07 Temporal-Difference Methods|temporal-difference learning algorithms]] can be viewed as stochastic approximation algorithms and hence have similar expressions
+- [[07 Temporal-Difference Methods|TD learning algorithms]] can be viewed as stochastic approximation algorithms and hence have similar expressions
 - They are important optimization techniques that can be applied to many other fields
 
 ## Later

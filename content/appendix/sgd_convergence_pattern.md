@@ -160,12 +160,12 @@ ax1.legend()
 
 # Second plot: Iteration Steps vs. Distance to Mean
 distance_sgd = np.linalg.norm(path_sgd - mean, axis=1)
-distance_mbgd_5 = np.linalg.norm(path_mbgd_8 - mean, axis=1)
-distance_mbgd_50 = np.linalg.norm(path_mbgd_64 - mean, axis=1)
+distance_mbgd_8 = np.linalg.norm(path_mbgd_8 - mean, axis=1)
+distance_mbgd_64 = np.linalg.norm(path_mbgd_64 - mean, axis=1)
 
 ax2.plot(range(len(distance_sgd)), distance_sgd, label="SGD (m=1)", color='orange', marker='o', **path_kwargs)
-ax2.plot(range(len(distance_mbgd_5)), distance_mbgd_5, label="MBGD (m=5)", color='green', marker='^', **path_kwargs)
-ax2.plot(range(len(distance_mbgd_50)), distance_mbgd_50, label="MBGD (m=50)", color='blue', marker='s', **path_kwargs)
+ax2.plot(range(len(distance_mbgd_8)), distance_mbgd_8, label="MBGD (m=8)", color='green', marker='^', **path_kwargs)
+ax2.plot(range(len(distance_mbgd_64)), distance_mbgd_64, label="MBGD (m=64)", color='blue', marker='s', **path_kwargs)
 ax2.set_title("Distance to Mean vs. Iteration")
 ax2.set_xlabel("Iteration step")
 ax2.set_ylabel("Distance to mean")

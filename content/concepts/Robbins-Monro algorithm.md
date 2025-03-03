@@ -47,7 +47,8 @@ where:
 
 - the model here refers to the expression of the function
 - $g(w)$ is a black box
-Philosophy: without model, we need data
+
+> Philosophy: without model, we need data
 
 ## Robbins-Monro Theorem
 
@@ -87,6 +88,12 @@ Then, the $w_k$ converges to the root $w^*$ satisfing $g(w^*)=0$ with probabilit
 
 - What ${a_k}$ satisfies the two conditions $\sum_{k=1}^{\infty} a_k = \infty$ and $\sum_{k=1}^{\infty} a_k^2 < \infty$? See $a_k$=[[appendix/alpha_k|1/k]]
 
+> [!NOTE] 实际RL中这三个条件一定要满足吗？
+>
+> - 一般来说，这三个条件是为了保证RM算法的收敛性，但实际应用中不一定要满足
+> - 但是不满足的话，算法可能不work，比如$g(w)=w^3-5$不满足condition 1，此时如果不设置对初始值的限制，可能会导致算法不收敛
+> - 但是实际应用RL中，我们往往都是设置$a_k$为一个非常小的constant，这样即使不符合condition 2，也往往都可以work
+
 ## Apply to mean estimation
 
 使用RM算法来求解mean estimation问题如下：
@@ -120,5 +127,3 @@ Then, the $w_k$ converges to the root $w^*$ satisfing $g(w^*)=0$ with probabilit
     w_{k+1} = w_{k} - \frac{1}{k}(w_{k} - x_k)
     $$
     - 这个公式就是RM算法的特例，其中$a_k = \frac{1}{k}$
-
-  

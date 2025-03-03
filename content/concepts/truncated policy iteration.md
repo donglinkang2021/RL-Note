@@ -57,11 +57,23 @@ $$
 \end{align*}}
 $$
 
-> [!summary] **P**olicy **I**teration&**V**alue **I**teration&**T**rucated **P**olicy **I**teration
->
-> ![[assets/Figure_PI_TPI_VI.png|center|300]]
->
-> 实际上三个算法的效果为PI>TPI>VI，而且通过TPI，可以很清晰的将价值迭代和策略迭代之间的关系紧密联系起来：
->
-> 1. PI的`Policy evaluation`部分和VI的`Policy update`部分的公式是一样的，都是通过Bellman equation来更新状态价值函数，但是有所区别的是PI中的`Policy evaluation`部分需要迭代至收敛，而VI中的`Policy update`部分只需要一次迭代。
-> 2. 观察TPI中的$j_{\text{truncate}}$，当这个参数为1时（再交换一下`Policy evaluation`和`Policy improvement`的顺序，同时保持pe中的$v_0$继承最新那个v），TPI就退化为VI，当这个参数为$\infty$时，TPI就变成了PI，所以TPI是PI和VI的一个折中方案。
+## Policy Iteration(PI) vs. Value Iteration(VI) vs. Trucated Policy Iteration(TPI)
+
+$$
+\begin{align*}
+  v_{\pi_1}^{(0)} &=v_0\\
+  \text{value iteration}\leftarrow v_{\pi_1}^{(1)} &= r_{\pi_1}+\gamma P_{\pi_1} v_{\pi_1}^{(0)}\\
+  v_{\pi_1}^{(2)} &= r_{\pi_1}+\gamma P_{\pi_1} v_{\pi_1}^{(1)}\\
+  \vdots\\
+  \text{truncated policy iteration}\leftarrow v_{\pi_1}^{(j)} &= r_{\pi_1}+\gamma P_{\pi_1} v_{\pi_1}^{(j-1)}\\
+  \vdots\\
+  \text{policy iteration}\leftarrow v_{\pi_1}^{(\infty)} &= r_{\pi_1}+\gamma P_{\pi_1} v_{\pi_1}^{(\infty)}\\
+\end{align*}
+$$
+
+![[assets/Figure_PI_TPI_VI.png|center|300]]
+
+实际上三个算法的效果为PI>TPI>VI，而且通过TPI，可以很清晰的将价值迭代和策略迭代之间的关系紧密联系起来：
+
+1. PI的`Policy evaluation`部分和VI的`Policy update`部分的公式是一样的，都是通过Bellman equation来更新状态价值函数，但是有所区别的是PI中的`Policy evaluation`部分需要迭代至收敛，而VI中的`Policy update`部分只需要一次迭代。
+2. 观察TPI中的$j_{\text{truncate}}$，当这个参数为1时（再交换一下`Policy evaluation`和`Policy improvement`的顺序，同时保持pe中的$v_0$继承最新那个v），TPI就退化为VI，当这个参数为$\infty$时，TPI就变成了PI，所以TPI是PI和VI的一个折中方案。
