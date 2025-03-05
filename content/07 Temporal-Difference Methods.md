@@ -38,6 +38,7 @@ ${\color{blue}\bar{q}}_{\color{red}k}$ is the TD target, which can be different 
 | Monte Carlo | $r_{t+1} + \gamma r_{t+2} + \gamma^2 r_{t+2} + \cdots$ |
 | n-step Sarsa | $r_{t+1} + \gamma r_{t+2} + \cdots + \gamma^n q_{\color{red}k}(s_{t+n}, a_{t+n})$ |
 | Sarsa | $r_{t+1} + \gamma q_{\color{red}k}(s_{t+1}, a_{t+1})$ |
+| Expected Sarsa | $r_{t+1} + \gamma \mathbb{E}_{\pi}[q_{\color{red}k}(s_{t+1}, A)]$ |
 | Q-learning | $r_{t+1} + \gamma \max_{a} q_{\color{red}k}(s_{t+1}, a)$ |
 
 ### Equation to solve
@@ -47,7 +48,18 @@ ${\color{blue}\bar{q}}_{\color{red}k}$ is the TD target, which can be different 
 | Monte Carlo | BE: $q_{\pi}(s, a) = \mathbb{E}_{\pi} \left[ R_{t+1} + \gamma R_{t+2} + \cdots \mid S_t=s,A_t=a \right]$ |
 | n-step Sarsa | BE: $q_{\pi}(s, a) = \mathbb{E}_{\pi} \left[ R_{t+1} + \gamma R_{t+2} + \cdots + \gamma^n q_{\pi}(s_{t+n}, a_{t+n}) \mid S_t=s,A_t=a \right]$ |
 | Sarsa | BE: $q_{\pi}(s, a) = \mathbb{E}_{\pi} \left[ R_{t+1} + \gamma q_{\pi}(S_{t+1}, A_{t+1}) \mid S_t=s,A_t=a \right]$ |
+| Expected Sarsa | BE: $q_{\pi}(s, a) = \mathbb{E}_{\pi} \left[ R_{t+1} + \gamma \mathbb{E}_{\pi}[q_{\pi}(S_{t+1}, A)] \mid S_t=s,A_t=a \right]$ |
 | Q-learning | BOE: $q(s, a) = \mathbb{E} \left[ R_{t+1} + \gamma \max_{a} q(S_{t+1}, a) \mid S_t=s,A_t=a \right]$ |
+
+### Need data
+
+| Algorithm | Data needed |
+| --- | --- |
+| Monte Carlo | $(s_t, a_t, r_{t+1}, s_{t+1}, a_{t+1},\cdots)$ |
+| n-step Sarsa | $(s_t, a_t, r_{t+1}, s_{t+1}, a_{t+1},\cdots, r_{t+n}, s_{t+n}, a_{t+n})$ |
+| Sarsa | $(s_t, a_t, r_{t+1}, s_{t+1}, a_{t+1})$ |
+| Expected Sarsa | $(s_t, a_t, r_{t+1}, s_{t+1})$ |
+| Q-learning | $(s_t, a_t, r_{t+1}, s_{t+1})$ |
 
 ## Summary
 

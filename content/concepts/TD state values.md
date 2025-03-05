@@ -69,6 +69,8 @@ $$
 - TD error: $\delta_{\color{red}t} \doteq v_{\color{red}t}(s_t) - \bar{v}_{\color{red}t}$
   - compared to MC error: $\delta_t \doteq v_{\color{red}t}(s_t) - G_t$
 
+> $\doteq$的意思是“定义为”，参考Sutton书中符号的定义
+
 ### TD target
 
 实际上我们这里的TD learning的目的就是使得随着迭代次数$\color{red}t$的增加，TD error $\delta_{\color{red}t}$逐渐减小，最终收敛到0，即$v_{\color{red}t}(s_t) \to \bar{v}_{\color{red}t}$，所以$\bar{v}_{\color{red}t}$又叫做TD target；
@@ -122,7 +124,7 @@ $$
   $$
   - if $v_{\color{red}t}=v_\pi$, then $\delta_{\color{red}t}=0$ (we want to achieve this)
   - if $\delta_{\color{red}t}\neq 0$, then $v_{\color{red}t}\neq v_\pi$
-- the TD error means information-gap obtained from the new experience sample $(s_t, r_{t+1}, s_{t+1})$
+- the TD error means information-gap(innovation) obtained from the new experience sample $(s_t, r_{t+1}, s_{t+1})$
 
 ### MC error & TD error
 
@@ -152,8 +154,8 @@ $$
 
 - the TD(0) in (3) is also called one-step TD
 - only estimate the state value of a given policy $\pi$
-  - does not estimate the action values like MC methods(TODO LATER)
-  - does not search for optimal policies like DP(PI,VI) methods(TODO LATER) 
+  - does not estimate the action values like MC methods(TODO LATER-->[[TD Sarsa#Implementation|Sarsa]])
+  - does not search for optimal policies like DP(PI,VI) methods(TODO LATER-->[[TD Qlearning#Version 3|Qlearning]]) 
 
 ## The idea of TD learning
 
@@ -272,10 +274,11 @@ By the [[TD state values#TD learning algorithm|TD learning algorithm]], $v_{\col
 
 > 这一节其实可以放在学完简单的Sarsa之后再来看
 
-| TD/Sarsa learning | MC learning |
-| --- | --- |
-| **Online**: TD learning is online. It can update the state/action values immediately after receiving a reward. | **Offline**: MC learning is offline. It has to wait until an episode has been completely collected. |
-| **Continuing tasks**: Since TD learning is online, it can handle both episodic and continuing tasks. | **Episodic tasks**: Since MC learning is offline, it can only handle episodic tasks that has terminate states. |
-| **Bootstrapping**: TD bootstraps because the update of a value relies on the previous estimate of this value. Hence, it requires initial guesses. | **Non-bootstrapping**: MC is not bootstrapping, because it can directly estimate state/action values without any initial guess. |
+| TD/Sarsa learning                                                                                                                                     | MC learning                                                                                                                                                                                                                           |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Online**: TD learning is online. It can update the state/action values immediately after receiving a reward.                                        | **Offline**: MC learning is offline. It has to wait until an episode has been completely collected.                                                                                                                                   |
+| **Continuing tasks**: Since TD learning is online, it can handle both episodic and continuing tasks.                                                  | **Episodic tasks**: Since MC learning is offline, it can only handle episodic tasks that has terminate states.                                                                                                                        |
+| **Bootstrapping**: TD bootstraps because the update of a value relies on the previous estimate of this value. Hence, it requires initial guesses.     | **Non-bootstrapping**: MC is not bootstrapping, because it can directly estimate state/action values without any initial guess.                                                                                                       |
 | **Low estimation variance**: TD has lower than MC because there are fewer random variables. For instance, Sarsa requires $R_{t+1}, S_{t+1}, A_{t+1}$. | **High estimation variance**: To estimate $q_\pi(s_t, a_t)$, we need samples of $R_{t+1} + \gamma R_{t+2} + \gamma^2 R_{t+3} + \cdots$. Suppose the length of each episode is $L$. There are $\| \mathcal{A} \|^L$ possible episodes. |
 
+> bootstrapping的意思是“自举”，即通过已有的估计值来估计新的值，有点像递归的意思，而non-bootstrapping则是直接用sample来估计值，不依赖于已有的估计值
