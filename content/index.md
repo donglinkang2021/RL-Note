@@ -1,4 +1,4 @@
-![[assets/Figure_chapterMap.png|center|500]]
+![[assets/draw/index.excalidraw.svg|center]]
 
 - Fundamental tools
   - [[01 Basic Concepts]]

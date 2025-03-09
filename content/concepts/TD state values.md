@@ -155,7 +155,7 @@ $$
 - the TD(0) in (3) is also called one-step TD
 - only estimate the state value of a given policy $\pi$
   - does not estimate the action values like MC methods(TODO LATER-->[[TD Sarsa#Implementation|Sarsa]])
-  - does not search for optimal policies like DP(PI,VI) methods(TODO LATER-->[[TD Qlearning#Version 3|Qlearning]]) 
+  - does not search for optimal policies like DP(PI,VI) methods(TODO LATER-->[[TD Qlearning#Version 3|Qlearning]])
 
 ## The idea of TD learning
 
