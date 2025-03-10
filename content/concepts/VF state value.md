@@ -219,6 +219,7 @@ RMSE结果对比：
 > - more about the basis function result, see
 >   - [[../appendix/poly_vs_fourier_basis#Polynomial basis|polynomial basis]]
 >   - [[../appendix/poly_vs_fourier_basis#Fourier basis|fourier basis]]
+>- more about how to visualize a matrix see [[appendix/visualize_matrix]]
 
 ## Summary of the story
 
