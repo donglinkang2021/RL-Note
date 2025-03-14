@@ -13,11 +13,15 @@ To find the optimal $w$, we need two steps:
 The objective function
 
 $$
-J(w) = E[(v(S) - \hat{v}(S, w))^2]
+J(w) = \mathbb{E}[(v(S) - \hat{v}(S, w))^2]
 $$
 
 - goal: find the best $w$ that can minimize $J(w)$
 - the expectation is with respect to the random variable $S\in \mathcal{S}$
+
+> [!NOTE] 如何求上面这个期望呢？
+>
+> 上面这个期望其实也可以写成$\mathbb{E}_{S}$，如果想求出来期望就必须先知道random varible S的分布；我们之前是怎么求期望的呢？之前都是可以通过Monte Carlo大量模拟的方法去求得期望的，但这里用模拟的方法求期望变得不太现实，退而求其次，我们可以用模拟的方法求得S的分布，得到分布求期望就可以写成概率形式的平均了。
 
 ### What is the probability distribution of $S$?
 
@@ -40,7 +44,7 @@ $$
 #### Stationary distribution
 
 - describes the long-run behavior(长期行为) of a Markov process
-- Stationary distribution 翻译成中文是：稳态分布
+- Stationary distribution(稳态分布)
 - let $\{d_\pi(s)\}_{s\in \mathcal{S}}$ denote the stationary distribution of the Markov process under policy $\pi$
 - the objective function becomes weighted squared error
   $$
@@ -254,7 +258,7 @@ $$
   $$
   J_E(w) = \mathbb{E}[(v_\pi(S) - v(S, w))^2] = \| \hat{v}(w) - v_\pi \|_D^2
   $$
-  where $\|x\|_D = x^\top D x$ and $D$ is a positive definite matrix
+  where $\|x\|_D = x^\top D x$ and $D$ is a diagonal matrix(each element is the stationary distribution $d_\pi(s)$ of the corresponding state)
 - Objective function 2: Bellman error
   $$
   J_{BE}(w) = \| \hat{v}(w) - \underbrace{(r_\pi + \gamma P_\pi \hat{v}(w))}_{\text{replace }v_\pi} \|_D^2  = \| \hat{v}(w) - T_\pi(\hat{v}(w)) \|_D^2
@@ -265,4 +269,4 @@ $$
   J_{PBE}(w) = \mathbb{E}[(\hat{v}(w) - M T_\pi(\hat{v}(w)))^2] = \| \hat{v}(w) - M T_\pi(\hat{v}(w)) \|_D^2
   $$
   where $M$ is a projection matrix
-- <font color="red">The TD-Linear algorithm minimizes the projected Bellman error</font>(just to learn $M = (I - \gamma P_\pi)^{-1}$?)
+- <font color="red">The TD-Linear algorithm minimizes the projected Bellman error</font>

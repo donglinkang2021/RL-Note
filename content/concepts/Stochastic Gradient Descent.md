@@ -8,7 +8,7 @@ $$
 
 - $w$ is the parameter to be optimized
 - $X$ is the random variable. The expectation is with respect to $X$
-- $w$ and $X$ can be either scalars or vectors. the functio $f(\cdot)$ is a scalar function
+- $w$ and $X$ can be either scalars or vectors. the function $f(\cdot)$ is a scalar function
 
 Method 1: gradient descent (GD)
 

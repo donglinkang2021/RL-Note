@@ -10,6 +10,21 @@
 > [!NOTE] 小思考
 > 和前面一章[[08 Value Function Methods]]做出的改进其实是异曲同工的，我们在之前是专注于如何得出value function，从而给它加了一个参数w，通过优化$J(w)$来逼近真实的价值函数，现在我们也是加了一个参数$\theta$希望通过优化$J(\theta)$
 
+## Outline
+
+1. [[concepts/PG idea|Basic idea of policy gradient]]
+2. [[concepts/PG metric|Metrics to define optimal policies]]
+3. [[concepts/PG metric gradient|Gradients of the metrics]]
+4. [[concepts/PG REINFORCE|Gradient ascent algorithm]]
+5. [[#Summary]]
+
+## Summary
+
+- Metrics for optimality
+- Gradients of the metrics
+- Gradient ascent algorithm
+  - REINFORCE
+
 ## Later
 
 policy-based plus value-based --> [[10 Actor-Critic Methods]]
