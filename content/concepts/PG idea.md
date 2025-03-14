@@ -45,7 +45,7 @@ where $\theta\in\mathbb{R}^m$ is a parameter vector.
 1. Define a metric (or objective function) to represent the quality of a policy: $J(\theta)$
 2. Use gradient-based optimization algorithms to search for the optimal policy:
    $$
-   \theta_{t+1} = \theta_t + \nabla J(\theta_t)
+   \theta_{t+1} = \theta_t + \alpha \nabla_\theta J(\theta_t)
    $$
 
 Although the idea is simple, the implementation is not trivial.

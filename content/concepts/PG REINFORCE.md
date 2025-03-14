@@ -55,6 +55,10 @@ $$
 \end{align*}}
 $$
 
+> [!NOTE] 复习：MC是offline的
+>
+> 我们这里是不能做到边收集数据边更新的，一定要等episode结束之后才能更新。后面介绍TD版本的方法就可以做incremental update(online)了
+
 ## Remarks
 
 ### How to do sampling?
@@ -118,12 +122,8 @@ $$
   \pi(a_t|s_t, \theta_{t+1}) < \pi(a_t|s_t, \theta_t)
   $$
 
-> [!NOTE] 关于 $\beta_t$ 的一些其他看法
->
-> 赵老师的PPT中还提及到这样一句话：$\beta_t$ can balance exploration and exploitation.
->
-> 里面提到了$\beta_t$和$q_t$成正比，我们很容易知道这是对的而且也必然会有：$q_t(s_t, a_t)\uparrow$ ---> $\beta_t\uparrow$ ---> $\pi(a_t|s_t, \theta_{t+1})\uparrow$, intends to **exploit** actions with greater values.
->
-> 但是紧接着赵老师有一个观点就不太对了：$\pi(a_t|s_t, \theta)\downarrow$ ---> $\beta_t\uparrow$ ---> $\pi(a_t|s_t, \theta_{t+1})\uparrow$, intends to **explore** actions with lower values.
->
-> 我们观测上面的泰勒展开的式子其实是 x + 1/x 的形式的，并不是成简单的反比关系，应该要以$\sqrt{\alpha q_t \|\nabla \pi\|}$为分界线才对，当动作概率小于这个值时，才符合上述的“动作概率越小下一次越大”；而当动作概率大于这个值时，下一次的动作概率就会变小。
+$\beta_t$ can balance exploration and exploitation.
+
+- $q_t(s_t, a_t)\uparrow$ ---> $\beta_t\uparrow$ ---> $\pi(a_t|s_t, \theta_{t+1})\uparrow$, intends to **exploit** actions with greater values.
+- $\pi(a_t|s_t, \theta)\downarrow$ ---> $|\beta_t|\uparrow$ ---> $|\pi(a_t|s_t, \theta_{t+1})-\pi(a_t|s_t, \theta_{t})|\uparrow$, intends to **explore** actions with lower probabilities if q>0, intends to **give up** actions with lower probabilities if q<0.
+
