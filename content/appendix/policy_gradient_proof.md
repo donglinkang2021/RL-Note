@@ -216,7 +216,7 @@ where
 
 ## TL;DR
 
-Using the matrix form, we can quickly summarize the above proof process.
+Using the matrix form, we can quickly summarize the above proof process. (Note that the $\nabla$ here is just the same as the operator $d$, **does not** represent the derivative of $\theta$, in short $\nabla\neq\nabla_\theta$)
 
 $$
 \begin{align*}

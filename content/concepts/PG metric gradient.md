@@ -72,3 +72,21 @@ Remarks:
   - the activation of the output layer is the `softmax` function
 - $\pi(a|s, \theta) \in [0, 1]$ for all $a\in\mathcal{A}$ and $\sum_a \pi(a|s, \theta) = 1$
   - the parameterized policy is **stochastic** and hence **exploratory**
+
+> [!NOTE] 一些矩阵想法
+>
+> 按照之前的做法，我们这里看到也是可以写成矩阵形式的，由上面定义，我们知道
+>
+> - $\phi$ is a `(n,m,k)` tensor
+> - $\theta$ is a `(k,1)` vector
+> - $\pi=\mathrm{softmax}(\phi \times \theta, \dim=1)$ is a `(n,m)` matrix
+>
+> 我们可以直接写成下面这样子：
+>
+> $$
+> \underbrace{\nabla_\theta\ln \pi}_{(n,m,k)} = \underbrace{\phi}_{(n,m,k)} - \underbrace{\pi}_{(n,1,m)} @ \underbrace{\phi}_{(n,m,k)}
+> $$
+>
+> 但是我们的$\nabla_\theta\ln \pi$的shape应该是`(k,1)`的，容易看出：在前向传播过程中，我们的$\theta$是和$\phi$ `(n,m,k)`中的每一个`(1,k)`都做了向量dot-product-sum的操作（这里的广播操作），所以在反向传播过程中，就应该对我们最后得到的一个梯度`(n,m,k)`取`mean(dim=0,dim=1)`，这样就得到了一个`(k,)`的梯度；或者可以直接将上面的矩阵形式reshape成`(k,n*m)`的形式，然后再取`mean(dim=1)`即可;
+>
+> TL;DR: 前向传播中的广播操作使得$\theta$复制了nxm份，所以在反向传播中，我们需要对nxm份的梯度取平均
