@@ -120,7 +120,7 @@ where $(S, A, R, S')$ are random variables.
 
 $$
 \boxed{\begin{align*}
-& \textbf{Algorithm 1}\; \text{Deep Q-learning with Experience Replay} \\
+& \textbf{Algorithm}\; \text{Deep Q-learning with Experience Replay} \\
 & \textbf{Initialization:} \\
 & \quad \text{Replay memory } \mathcal{B} \text{ with capacity } N. \\
 & \quad \text{Main network } q(s, a; \mathbf{w}) \text{ with random weights } \mathbf{w}. \\
