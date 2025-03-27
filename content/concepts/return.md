@@ -9,7 +9,7 @@ s_1 \xrightarrow[r=0]{\color{blue} a_2} s_2
 $$
 The $\color{blue}\text{return}$ of this trajectory is the sum of all the rewards collected along the trajectory:
 $$
-\text{return} = 0 + 0 + 0 + 1 = 1 
+\text{return} = 0 + 0 + 0 + 1 = 1
 $$
 
 A different policy gives a different policy:

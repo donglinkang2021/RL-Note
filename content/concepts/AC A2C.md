@@ -83,7 +83,12 @@ X \doteq (q_\pi(S,A) {\color{blue} - b(S)}) \nabla_\theta \ln \pi(A|S, \theta)
 $$
 
 - we have $\mathbb{E}(X)$ is invarient to $b(S)$ from [[#Why is it valid?|above]]
-- we want that our $b(S)$ can minimize the $\mathrm{var}(X)$, usually, $b(S)=v_\pi(S)$ is a suboptimal baseline, see [[appendix/optimal_baseline|derivation]]
+- we want that our $b(S)$ can minimize the $\mathrm{var}(X)$, usually, $b(S)=v_\pi(S)$ is a suboptimal baseline, see [[appendix/optimal_baseline|the derivation of the optimal baseline]]
+
+> [!TLDR] 为什么要引入baseline
+>
+> 1. 引入baseline不改变$\mathbb{E}$，即不改变原有的policy gradient的equation
+> 2. 引入optimal baseline的目的是为了减小$\mathrm{var}(X)$，通常选择$v_\pi(S)$作为baseline，我希望采样到的每个$X$都尽可能的接近$\mathbb{E}(X)$，这样就可以减小$\mathrm{var}(X)$
 
 ## Algorithm
 
@@ -121,16 +126,19 @@ $$
 Refer to [[../07 Temporal-Difference Methods#A unified point of view|TD methods]], we can replace $q_\pi(s,a)$ by MC error or TD error:
 
 $$
-\mathbb{E}_{S\sim\mu,A\sim\pi}\left[
+\begin{align*}
+    &\mathbb{E}_{S\sim\mu,A\sim\pi}\left[
     {\color{violet}q_\pi(S,A)} - v_\pi(S) | S=s_t, A=a_t
-\right] = \begin{cases}
-    \mathbb{E}\left[
-        {\color{violet}G} - v_\pi(S) | S=s_t, A=a_t
-    \right], & (\text{MC error}) \\
-    \mathbb{E}\left[
-        {\color{violet}R+\gamma v_\pi(S')} - v_\pi(S) | S=s_t, A=a_t
-    \right], & (\text{TD error}) \\
-\end{cases}
+\right] \\
+    =&\begin{cases}
+        \mathbb{E}\left[
+            {\color{violet}G} - v_\pi(S) | S=s_t, A=a_t
+        \right], & (\text{MC error}) \\
+        \mathbb{E}\left[
+            {\color{violet}R+\gamma v_\pi(S')} - v_\pi(S) | S=s_t, A=a_t
+        \right], & (\text{TD error}) \\
+    \end{cases}
+\end{align*}
 $$
 
 So the algorithm can be written as TD version:

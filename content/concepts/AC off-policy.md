@@ -1,3 +1,8 @@
+## Introduction
+
+- Policy gradient is on-policy, because the gradient $\nabla_\theta J(\theta) = \mathbb{E}_{S\sim\mu, {\color{red}A\sim\pi}}[*]$
+- We can convert it to off-policy by using importance sampling.
+
 ## Illustrative Example
 
 Consider a random variable $X\in\mathcal{X}=\{+1,-1\}$. If the probability distribution of $X$ is $p_0$:
@@ -25,7 +30,7 @@ $$
 Then, the average value can converge to the expectation:
 
 $$
-\bar{x} = \frac{1}{n}\sum_{i=1}^n x_i \xrightarrow{n\to\infty} \mathbb{E}[X]
+{\color{orangered}\bar{x}} = \frac{1}{n}\sum_{i=1}^n {\color{blue}x_i} \xrightarrow{n\to\infty} \mathbb{E}[X]
 $$
 
 ![[../assets/Figure_Samples_Average.png|center|500]]
@@ -83,7 +88,7 @@ $$
 $$
 
 - If $p_1(x_i) = p_0(x_i)$, the importance weight is one and $\bar{f}$ becomes $\bar{x}$.
-- If $p_0(x_i) \ge p_1(x_i)$, $x_i$ can be more often sampled by $p_0$ than $p_1$. The importance weight $> 1$ can emphasize the importance of this sample.
+- If $p_0(x_i) \ge p_1(x_i)$, $x_i$ can be more often sampled by $p_0$ than $p_1$. The importance weight $> 1$ can emphasize the importance of this sample, vice versa.
 
 > [!faq] 你可能会问：如果都知道$p_0$和$p_1$了，为什么不直接计算$p_0$的期望呢（还搁这计算$\bar{f}$）？
 >
@@ -100,8 +105,8 @@ If $\{x_i\}\sim p_1$, then
 
 $$
 \begin{align*}
-\bar{x} = \frac{1}{n}\sum_{i=1}^n x_i \xrightarrow{n\to\infty} \mathbb{E}_{\color{blue}X\sim p_1}[X] \\
-\bar{f} = \frac{1}{n}\sum_{i=1}^n \frac{p_0(x_i)}{p_1(x_i)}x_i \xrightarrow{n\to\infty} \mathbb{E}_{\color{blue}X\sim p_0}[X] \\
+{\color{blue}\bar{x}} = \frac{1}{n}\sum_{i=1}^n {\color{orangered}x_i} \xrightarrow{n\to\infty} \mathbb{E}_{\color{blue}X\sim p_1}[X] \\
+{\color{green}\bar{f}} = \frac{1}{n}\sum_{i=1}^n \frac{p_0({\color{orangered}x_i})}{p_1({\color{orangered}x_i})}{\color{orangered}x_i} \xrightarrow{n\to\infty} \mathbb{E}_{\color{green}X\sim p_0}[X] \\
 \end{align*}
 $$
 

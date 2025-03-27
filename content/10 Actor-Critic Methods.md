@@ -1,5 +1,7 @@
 - **Gap**: policy-based + value-based
-  $$\theta_{t+1}=\theta_{t}+\alpha \nabla_\theta \ln \pi(a_t \mid s_t, \theta_t) {\color{Red}  q_t(s_t,a_t)}$$
+  $$
+  \theta_{t+1}=\theta_{t}+\alpha {\color{Red}  q_t(s_t,a_t)}\nabla_\theta \ln \pi(a_t \mid s_t, \theta_t)
+  $$
 - Algorithms
   - the simplest actor-critic (QAC)
   - Advantage actor-critic (A2C)
@@ -13,10 +15,12 @@
 ## Introduction
 
 Actor-critic methods are still policy gradient methods.
+
 - emphasize(着重于) the structure that incorporates the policy gradient and value-based methods
 What are "actor" and "critic"?
 - "actor" refers to policy update
 - "critic" refers to policy evaluation(or value estimation)
+
 ## Outline
 
 1. [[concepts/AC QAC|The simplest actor-critic]]

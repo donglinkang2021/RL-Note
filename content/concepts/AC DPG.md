@@ -1,5 +1,9 @@
 ## Introduction
 
+> [!warning] 注意
+>
+> 本节出现的所有$\mu$都是指的是一个映射，而不是之前章节所提及的on-policy distribution。
+
 Up to now, the policies used in the policy gradient methods are all stochastic since $\pi(a|s,\theta) > 0$ for every $(s,a)$.
 
 Can we use deterministic policies in the policy gradient methods? The benefit is that it can handle **continuous action spaces**.
@@ -35,10 +39,10 @@ $$
 
 where $d_0(s)$ is a probability distribution satisfying $\sum_{s\in\mathcal{S}} d_0(s) = 1$.
 
-- $d_0$ is selected to be independent of $\theta$. The gradient in this case is easier to calculate.
-- There are two special yet important cases of selecting $d_0$.
-  - The first special case is that $d_0(s_0) = 1$ and $d_0(s\neq s_0) = 0$, where $s_0$ is a specific starting state of interest.
-  - The second special case is that $d_0$ is the stationary distribution of a behavior policy that is different from $\mu$.
+> [!NOTE] How to select $d_0$?
+>
+> - same as [[PG metric#How to select the distribution $d$?|the last lecture]].
+> - normal case: uniform; special case: one-hot, stationary distribution
 
 In the discounted case where $\gamma\in(0,1)$, the gradient of $J(\theta)$ is
 
@@ -58,6 +62,8 @@ One important difference from the stochastic case:
 
 - The gradient does not involve the distribution of the action $A$.
 - As a result, the deterministic policy gradient method is off-policy.
+
+> For detail, see [[appendix/deterministic_policy_gradient_proof|Proof]].
 
 ## Algorithm of deterministic policy gradient
 
