@@ -170,7 +170,14 @@ $$
 - the second <font color=red>term</font> of this formula recalls the third line of [[Bellman Equation#^08601a|this derivation]]
 
 > [!NOTE] Bellman Equation拆解成三条式子来记忆
-> $$\begin{align*}{\color{purple}v_\pi(s)} & = r_\pi(s)+\gamma\sum_{s'}p(s'|s) {\color{purple}v_\pi(s')} \\r_{\pi}(s)&\triangleq\sum_{a}\pi(a|s)\sum_{r}p(r|s,a)r \\p_{\pi}(s^{^{\prime}}|s)&\triangleq\sum_{a}\pi(a|s)p(s^{^{\prime}}|s,a)\end{align*}$$
+>
+> $$
+> \begin{align*}{
+> \color{purple}v_\pi(s)} & = r_\pi(s)+\gamma\sum_{s'}p(s'|s) {\color{purple}v_\pi(s')} \\
+> r_{\pi}(s)&\triangleq\sum_{a}\pi(a|s)\sum_{r}p(r|s,a)r \\
+> p_{\pi}(s'|s)&\triangleq\sum_{a}\pi(a|s)p(s'|s,a)
+> \end{align*}
+> $$
 
 Matrix form:
 $$
