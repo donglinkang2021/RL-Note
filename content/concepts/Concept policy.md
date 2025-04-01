@@ -1,3 +1,5 @@
+# Policy
+
 $\color{blue}\text{Policy}$: At state $s$, the probability to choose action $a$ is $\pi(a\mid s)$ ^0c440e
 
 > Policy tells the agent what actions to take at a state.

@@ -1,3 +1,5 @@
+# Deep Q-network(DQN)
+
 ## Introduction
 
 **Deep** Q-learning or deep Q-**network** (DQN) is one of the earliest and most successful algorithms that introduce deep neural networks into reinforcement learning. 

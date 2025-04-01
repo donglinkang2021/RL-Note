@@ -1,3 +1,5 @@
+# Stationary distribution
+
 ## Explanation
 
 - distribution: the distribution of the state
@@ -20,7 +22,7 @@ $$
 
 ## Example
 
-还记得我们之前的[[Bellman Equation#Matrix-vector form|Bellman Equation Matrix Form]]:
+还记得我们之前的[[BE Bellman Equation#Matrix-vector form|Bellman Equation Matrix Form]]:
 
 $$
 v_\pi = r_\pi + \gamma P_\pi v_\pi

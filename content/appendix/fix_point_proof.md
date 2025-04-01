@@ -1,3 +1,5 @@
+# Proof of the fixed point equation
+
 Assume you have $v_\pi = r_\pi + \gamma P_\pi v_\pi$, prove the iterative form is apporx to the fix point $v_\pi$:
 $$
 v_{k+1} = r_\pi + \gamma P_\pi v_k

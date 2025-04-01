@@ -1,3 +1,5 @@
+# 10 Actor-Critic Methods
+
 - **Gap**: policy-based + value-based
   $$
   \theta_{t+1}=\theta_{t}+\alpha {\color{Red}  q_t(s_t,a_t)}\nabla_\theta \ln \pi(a_t \mid s_t, \theta_t)

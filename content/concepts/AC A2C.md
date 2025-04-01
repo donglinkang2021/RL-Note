@@ -1,3 +1,5 @@
+# Advantage Actor Critic(A2C)
+
 ## Introduction
 
 The [[PG metric gradient#Introduction|policy gradient theorem]] can be generalized to include a comparison of the action value to an arbitrary basline $b(s)$:

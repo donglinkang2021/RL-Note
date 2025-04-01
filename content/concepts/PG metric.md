@@ -1,3 +1,5 @@
+# Two metric of policy gradient
+
 ## Metric 1: Average value
 
 The first metric is the average state value or simply called $\color{blue}\text{average value}$:

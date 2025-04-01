@@ -1,6 +1,8 @@
+# 08 Value Function Methods
+
 - **Gap**: tabular representaion to function representation
 - Algorithms
-  - state value estimation with Value Function Approxmation (VFA)
+  - state value estimation with Value Function Approximation (VFA)
     $$
     \min_w J(w) = \mathbb{E}(v_\pi(S) - \hat{v}(S, w))
     $$
@@ -26,7 +28,7 @@
 - Value Function Approximation (VFA)
 - basic idea
   - discrete(tabular) --> continuous(function)
-  - limit storage --> unlimited approxmation(just different mapping way)
+  - limit storage --> unlimited approximation(just different mapping way)
   - generalization --> unseen states
 - algorithms
   - state value estimation

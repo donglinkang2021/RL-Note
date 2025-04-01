@@ -1,8 +1,10 @@
+# Temporal-Difference State values
+
 ## Introduction
 
 1. 本章要做的事情是在policy evaluation中的计算$v_\pi$
 2. policy evaluation<->prediction, policy improvement<->control
-3. 之前的方法是model-based的方法，通过不断迭代[[policy iteration#Algorithm|pi的第一个方程]]来得到可以评估$v_\pi$，现在的方法则是model-free的方法，但与every-visit MC有所不同，我们不需要一个完整的episode，只需要下一步的state和reward即可开始迭代计算$v_\pi$，这是一种非常优雅的incremental manner
+3. 之前的方法是model-based的方法，通过不断迭代[[VI&PI policy iteration#Algorithm|pi的第一个方程]]来得到可以评估$v_\pi$，现在的方法则是model-free的方法，但与every-visit MC有所不同，我们不需要一个完整的episode，只需要下一步的state和reward即可开始迭代计算$v_\pi$，这是一种非常优雅的incremental manner
 
 ## Algorithm description
 
@@ -108,7 +110,7 @@ $$
   \delta_{\pi, {\color{red}t}} \doteq v_\pi(s_t) - \left[ r_{t+1} + \gamma v_\pi(s_{t+1}) \right]
   $$
   
-  We know from Chapter 02 [[state value]]
+  We know from Chapter 02 [[BE state value|state value]]
   $$
   \begin{align*}
     v_\pi(s) &= \mathbb{E}_\pi[G_t \mid S_t = s] \\
@@ -163,7 +165,7 @@ $$
 >
 > A: Given a policy $\pi$, to solve the Bellman equation use model-free method.
 >
-> 回顾之前出现过的几种解贝尔曼方程的算法[[Bellman Equation#Solve the state values|closed-form solution&iterative solution]]，我们之前用过迭代的方式来逐渐逼近$v_\pi$，TD也是采取迭代的方式来做，只不过和之前有所不同：
+> 回顾之前出现过的几种解贝尔曼方程的算法[[BE Bellman Equation#Solve the state values|closed-form solution&iterative solution]]，我们之前用过迭代的方式来逐渐逼近$v_\pi$，TD也是采取迭代的方式来做，只不过和之前有所不同：
 >
 > 1. 这里的迭代是incremental的，每次只需要一个新的experience sample $(s_t, r_{t+1}, s_{t+1})$，然后就可以更新$v_{\color{red}t}(s_t)$，这样就可以逐渐逼近$v_\pi$
 >    - 和MC不同，MC需要一个完整的episode，然后才能get mean expectation，从而更新$v(s)$, MC is non-incremental
@@ -172,7 +174,7 @@ $$
 
 ### Use RM to solve Bellman Equation
 
-By definition of [[state value]] of a policy $\pi$:
+By definition of [[BE state value|state value]] of a policy $\pi$:
 $$
 \begin{align*}
 v_\pi(s) &= \mathbb{E}_\pi[G_t \mid S_t = s] \\
@@ -180,7 +182,7 @@ v_\pi(s) &= \mathbb{E}_\pi[G_t \mid S_t = s] \\
 \end{align*}
 $$
 
-Where $G$ is the  [[return#Discounted return|discounted return]] of the next state $S'$:
+Where $G$ is the  [[Concept return#Discounted return|discounted return]] of the next state $S'$:
 $$
 \begin{align*}
     \mathbb{E}_\pi[G_{t+1} \mid S_t = s] &= \sum_a \pi(a|s) \sum_{s'} p(s'|s,a)v_\pi(s') \\
@@ -188,7 +190,7 @@ $$
 \end{align*}
 $$
 
-- for derivation of the first equation, see [[Bellman Equation#^08601a|here]]
+- for derivation of the first equation, see [[BE Bellman Equation#^08601a|here]]
 
 So we have
 $$

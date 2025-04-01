@@ -1,3 +1,5 @@
+# 07 Temporal-Difference Methods
+
 - Classic RL algorithms
 - Algorithms:
   - TD learning of state values

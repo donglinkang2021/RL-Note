@@ -1,8 +1,10 @@
+# Episode
+
 When interacting with the enviroment following a policy, the agent stop at some terminal states. The result trajectory is called an episode(or a trial).
 
 > 翻译成一次尝试会不会更好一点
 
-An $\color{blue}\text{episode}$ is usually to be a finite [[return|trajectory]] ^679b06
+An $\color{blue}\text{episode}$ is usually to be a finite [[Concept return|trajectory]] ^679b06
 $$
 s_1 \xrightarrow[r=0]{\color{blue} a_2} s_2
 \xrightarrow[r=0]{\color{orange} a_3} s_5

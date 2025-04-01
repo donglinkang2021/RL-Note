@@ -1,3 +1,5 @@
+# 04 Value Iteration & Policy Iteration
+
 - First algorithms for optimal policies
 - Three algorithms:
   - value iteration vi
@@ -10,9 +12,9 @@
 
 ## Outline
 
-1. [[concepts/value iteration|Value iteration algorithm]]
-2. [[concepts/policy iteration|Policy iteration algorithm]]
-3. [[concepts/truncated policy iteration|Truncated policy iteration algorithm]]
+1. [[concepts/VI&PI value iteration|Value iteration algorithm]]
+2. [[concepts/VI&PI policy iteration|Policy iteration algorithm]]
+3. [[concepts/VI&PI truncated policy iteration|Truncated policy iteration algorithm]]
 
 ## Summary
 

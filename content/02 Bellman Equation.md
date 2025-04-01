@@ -1,3 +1,5 @@
+# 02 Bellman Equation
+
 - One concept: state value
 
 $$
@@ -16,17 +18,17 @@ $$
 ## Outline
 
 1. [[#Motivating examples]]
-2. [[concepts/state value|State value]]
-3. [[concepts/Bellman Equation#Derivation|Derivation]]
-4. [[concepts/Bellman Equation#Matrix-vector form|Matrix-vector form]]
-5. [[concepts/Bellman Equation#Solve the state values|Solve the state values]]
-6. [[concepts/action value|Action value]]
+2. [[concepts/BE state value|State value]]
+3. [[concepts/BE Bellman Equation#Derivation|Derivation]]
+4. [[concepts/BE Bellman Equation#Matrix-vector form|Matrix-vector form]]
+5. [[concepts/BE Bellman Equation#Solve the state values|Solve the state values]]
+6. [[concepts/BE action value|Action value]]
 7. [[#Summary]]
 
 ## Motivating examples
 
 Calculating return is important to evaluate a policy.
-[[concepts/return|Return]] is the (discounted) sum of the rewards obtained along a trajectory
+[[concepts/Concept return|Return]] is the (discounted) sum of the rewards obtained along a trajectory
 
 ![[assets/draw/bellman_equation_example.excalidraw.svg|center|300]]
 
@@ -113,7 +115,7 @@ $$
   - matrix form:
     - $v_\pi = \pi @ q_\pi$
     - $q_\pi = P_rR+\gamma P_s v_\pi$
-  - See [[concepts/action value#Matrix form|All in one]]
+  - See [[concepts/BE action value#Matrix form|All in one]]
 - Closed-form solution and iterative solution.
 
 ## Later

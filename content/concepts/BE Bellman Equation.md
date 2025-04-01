@@ -1,3 +1,5 @@
+# Bellman Equation
+
 ## Derivation
 
 Consider a random trajectory:
@@ -167,7 +169,7 @@ r_\pi(s)
 $$
 
 - ${\color{blue}r_\pi(s)}={\color{blue}\mathbb{E}[R_{t+1}\mid S_t=s]}$
-- the second <font color=red>term</font> of this formula recalls the third line of [[Bellman Equation#^08601a|this derivation]]
+- the second <font color=red>term</font> of this formula recalls the third line of [[BE Bellman Equation#^08601a|this derivation]]
 
 > [!NOTE] Bellman Equation拆解成三条式子来记忆
 >

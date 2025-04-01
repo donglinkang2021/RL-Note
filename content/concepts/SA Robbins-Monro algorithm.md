@@ -1,3 +1,5 @@
+# Robbins-Monro algorithm(RM)
+
 ## Introduction
 
 Stochasitic approximation (SA):

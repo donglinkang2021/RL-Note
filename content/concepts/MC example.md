@@ -1,3 +1,5 @@
+# Example of Monte-Carlo
+
 Flip a coin:
 
 The result is denoted as a random variable X

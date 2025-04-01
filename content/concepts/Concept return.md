@@ -1,3 +1,5 @@
+# Return
+
 ![[assets/draw/trajectory_return.excalidraw.svg|center|400]]
 
 A $\color{blue}\text{trajectory}$ is state-action-reward chain:

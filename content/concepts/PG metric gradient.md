@@ -1,3 +1,5 @@
+# Gradient of the PG metric
+
 ## Introduction
 
 > [!NOTE] 预告

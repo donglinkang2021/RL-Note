@@ -1,3 +1,5 @@
+# Off-policy Actor Critic
+
 ## Introduction
 
 - Policy gradient is on-policy, because the gradient $\nabla_\theta J(\theta) = \mathbb{E}_{S\sim\mu, {\color{red}A\sim\pi}}[*]$

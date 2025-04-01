@@ -1,3 +1,5 @@
+# Action value
+
 - State value: the average return the agent can get starting from a state
 - Action value: the average return the agent can get starting from a state and taking an action
 
@@ -22,7 +24,7 @@ Hence,
 $$
 {\color{red}v_\pi(s)} = \sum_a \pi(a\mid s) {\color{blue}q_\pi(s,a)}
 $$
-Also we can expand it, refer to [[Bellman Equation#^65d540| the derivation of state value]]
+Also we can expand it, refer to [[BE Bellman Equation#^65d540| the derivation of state value]]
 $$
 {\color{blue}q_\pi(s,a)} = \sum_r p(r\mid s, a) r + \gamma \sum_{s'}  p(s'|s,a) {\color{red}v_\pi(s')}  
 $$

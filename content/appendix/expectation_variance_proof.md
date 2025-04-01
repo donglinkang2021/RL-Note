@@ -1,4 +1,4 @@
-> Proof of Expectation and Variance of Sample Mean
+# Proof of Expectation and Variance of Sample Mean
 
 $$
 \begin{align*}

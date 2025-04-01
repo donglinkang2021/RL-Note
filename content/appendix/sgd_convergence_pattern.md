@@ -1,3 +1,5 @@
+# Stochastic Gradient Descent Convergence Pattern
+
 ## Pattern and Analysis
 
 ![[../assets/Figure_SGD_convergence.png|center|700]]

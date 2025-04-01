@@ -1,4 +1,4 @@
-## Experiment
+# Experiment of Different Basis Functions
 
 ![[../assets/Comparison_of_Different_Basis_Functions_for_Function_Approximation.png|center]]
 
@@ -129,10 +129,9 @@ $$
 | :-------------------------------------------------: | :-------------------------------------------------------------------------------: |
 | ![[../assets/Figure_True_State_Values_3D.png\|300]] | ![[../assets/Estimated_State_Values(TD-Linear_fourierq-3_alpha=0.0005).png\|300]] |
 
-
 ## Appendix
 
-复现[[#Experiment]]的结果代码如下（注意这里的代码生成的数据就符合$x,y \in [0, 1]$，如果是网格数据的话可以简单将纵横坐标轴的值除以行数和列数，保证为1就可以学到东西了）：
+复现[[#Experiment of Different Basis Functions]]的结果代码如下（注意这里的代码生成的数据就符合$x,y \in [0, 1]$，如果是网格数据的话可以简单将纵横坐标轴的值除以行数和列数，保证为1就可以学到东西了）：
 
 ```shell
 python feature.py

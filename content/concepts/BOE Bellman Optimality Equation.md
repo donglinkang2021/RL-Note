@@ -1,3 +1,5 @@
+# Bellman Optimality Equation
+
 ## Introduction
 
 Bellman optimality equation (elementwise form):

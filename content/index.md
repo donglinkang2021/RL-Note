@@ -1,3 +1,5 @@
+# Index
+
 ![[assets/draw/index.excalidraw.svg|center]]
 
 - Fundamental tools
@@ -7,7 +9,7 @@
 - Algorithms/Methods
   - [[04 Value Iteration & Policy Iteration]]
   - [[05 Monte Carlo Methods]]
-  - [[06 Stochastic Approxmation]]
+  - [[06 Stochastic Approximation]]
   - [[07 Temporal-Difference Methods]]
   - [[08 Value Function Methods]]
   - [[09 Policy Gradient Methods]]

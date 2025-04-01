@@ -1,3 +1,5 @@
+# Value Iteration
+
 - Bellman optimality equation
     $$
     v=f(v)=\max_\pi(r_\pi+\gamma P_\pi v)
@@ -43,6 +45,13 @@ $$
 
 ## Appendix
 
+Here is the implementation of value iteration algorithm for the FrozenLake environment in gymnasium. The code includes:
+
+1. two implementations: one using element-wise operations and the other using matrix form
+2. a function to print the state values and policy in a grid format
+3. a video of the agent's performance in the FrozenLake environment
+4. a 32x32 map with 40% holes
+
 <div align="center">
 <video width="400" height="400" controls>
   <source src="../assets/vedio/fronzenlake-value-iteration-episode-0.mp4" type="video/mp4">
@@ -50,7 +59,12 @@ $$
 </video>
 </div>
 
+```bash
+python value_iteration_frozenlake.py
+```
+
 ```python
+# value_iteration_frozenlake.py
 import gymnasium as gym
 from gymnasium.envs.toy_text.frozen_lake import FrozenLakeEnv, generate_random_map
 import numpy as np
@@ -95,6 +109,42 @@ def value_iteration_element_wise(env, gamma=0.99, tol=1e-10):
     policy = action_value.argmax(axis=1)
     return state_value, policy
 
+def value_iteration_matrix_form(env, gamma=0.99, tol=1e-10):
+    model_P = env.P # n_states x m_actions x (prob, next_state, reward, done)
+    n_states = env.observation_space.n
+    m_actions = env.action_space.n
+    
+    # Initialize state value and action value
+    V = np.zeros(n_states)
+    Q = np.zeros((n_states, m_actions))
+
+    P_s = np.zeros((n_states, m_actions, n_states))
+    R = np.zeros((n_states, m_actions))
+    is_done = np.zeros((n_states, m_actions))
+
+    # Construct the transition and reward matrices
+    for state in range(n_states):
+        for action in range(m_actions):
+            for prob, next_state, reward, done in model_P[state][action]:
+                P_s[state][action][next_state] = prob
+                R[state][action] = reward
+                is_done[state][action] = done
+
+    while True:
+        old_V = V.copy()
+        # Update action value using matrix multiplication
+        Q = R + gamma * np.einsum('ijk,k->ij', P_s, V) * (1 - is_done)
+
+        # Update state value
+        V = np.max(Q, axis=1)
+
+        # Check convergence
+        if np.max(np.abs(old_V - V)) < tol:
+            break
+
+    pi = np.argmax(Q, axis=1)
+    return V, pi
+
 def print_state_value_and_policy(state_value, policy, map_size):
     """
     Print the state value and policy in a grid format using tabulate.
@@ -129,7 +179,7 @@ def main():
     env = FrozenLakeEnv(
         desc = generate_random_map(
             size = 32, # size of the map
-            p = 0.6, # probability of having a hole
+            p = 0.6, # probability of a tile is frozen
             seed = 42
         ),
         is_slippery = False, # slippery or not
@@ -137,7 +187,8 @@ def main():
     )
     
     optimal_state_value, optimal_policy = value_iteration_element_wise(env)
-    # print_state_value_and_policy(optimal_state_value, optimal_policy, env.ncol)
+    # optimal_state_value, optimal_policy = value_iteration_matrix_form(env)
+    print_state_value_and_policy(optimal_state_value, optimal_policy, env.ncol)
 
     env = gym.wrappers.RecordVideo(
         env,
@@ -159,4 +210,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 ```

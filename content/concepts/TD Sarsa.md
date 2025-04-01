@@ -1,3 +1,5 @@
+# Temporal-Difference Sarsa
+
 ## Introduction
 
 - [[TD state values#TD learning algorithm|TD algorithm]] introduced before to estimate state values
@@ -70,9 +72,9 @@ $$
 
 ### n-step Sarsa Core Idea
 
-> 非常自然的，受之前的[[Stochastic Gradient Descent#BGD, MBGD and SGD|BGD>MBGD>SGD]](batch size的折中)和[[truncated policy iteration#Policy Iteration(PI) vs. Value Iteration(VI) vs. Trucated Policy Iteration(TPI)|PI>TPI>VI]](policy evaluation iteration的折中)，我们这里也可以对MC(一个完整的episode)和Sarsa(一个episode中的一步)进行折中(需要n-step)
+> 非常自然的，受之前的[[SA Stochastic Gradient Descent#BGD, MBGD and SGD|BGD>MBGD>SGD]](batch size的折中)和[[VI&PI truncated policy iteration#Policy Iteration(PI) vs. Value Iteration(VI) vs. Trucated Policy Iteration(TPI)|PI>TPI>VI]](policy evaluation iteration的折中)，我们这里也可以对MC(一个完整的episode)和Sarsa(一个episode中的一步)进行折中(需要n-step)
 
-The definition of [[action value]] is
+The definition of [[BE action value|action value]] is
 
 $$
 q_\pi(s,a) = \mathbb{E}[G_t \mid S_t=s, A_t=a]

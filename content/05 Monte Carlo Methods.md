@@ -1,3 +1,5 @@
+# 05 Monte Carlo Methods
+
 - **Gap**: how to do model-free learning
 - Mean estimation with sampling data
 
@@ -29,5 +31,5 @@ $$
 
 ## Later
 
-- preliminiary of TD --> [[06 Stochastic Approxmation]]
+- preliminiary of TD --> [[06 Stochastic Approximation]]
 - non-incremental to incremental --> [[07 Temporal-Difference Methods]]

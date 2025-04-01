@@ -1,3 +1,5 @@
+# 等比数列求和
+
 设
 $$
 S_n = 1 + \gamma + \gamma^2 + \dots + \gamma^{n-1} = \sum_{i = 0}^{n-1}\gamma^i

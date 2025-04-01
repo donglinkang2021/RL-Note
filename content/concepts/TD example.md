@@ -1,3 +1,5 @@
+# Example of Temporal-Difference
+
 ## Revisit the mean estimation problem
 
 $$
@@ -14,7 +16,7 @@ based on some i.i.d. samples $\{x\}$ of $X$.
         &= g(w) + \eta
    \end{align*}
    $$
-3. update $w$ by [[Robbins-Monro algorithm#Robbins-Monro algorithm|RM]]
+3. update $w$ by [[SA Robbins-Monro algorithm#Robbins-Monro algorithm|RM]]
    $$
    w_{k+1} = w_k - \alpha_k \tilde{g}(w_k, \eta_k) = w_k - \alpha_k (w_k - x_k)
    $$

@@ -1,3 +1,5 @@
+# Optimal policy
+
 The state value could be used to evaluate if a policy is good or not: if
 $$
 v_{\pi_1}(s) \ge v_{\pi_2}(s) \quad \forall s\in \mathcal{S}
@@ -13,4 +15,4 @@ questions:
 - optimal policy unique?
 - policy stochastic or deterministic?
 - how to obtain optimal policy?
-to solve this, see next-->[[Bellman Optimality Equation]]
+to solve this, see next-->[[BOE Bellman Optimality Equation]]

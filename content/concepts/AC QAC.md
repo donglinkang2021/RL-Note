@@ -1,3 +1,5 @@
+# Simplest Q Actor Critic(QAC)
+
 ## Revisit
 
 Revisit the idea of policy gradient introduced in the [[../09 Policy Gradient Methods|last lecture]].

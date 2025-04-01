@@ -1,3 +1,5 @@
+# Monte-Carlo with epsilon-greedy
+
 ## Soft Policy
 
 - deterministic policy: greedy policy(only choose the max q action, other unconsidered action probability is just 0)

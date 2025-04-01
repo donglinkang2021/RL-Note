@@ -1,3 +1,5 @@
+# Reward
+
 $\color{blue}\text{Reward}$ is one of the most unique concepts of RL
 
 - a real number after taking an action

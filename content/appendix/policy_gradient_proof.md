@@ -282,7 +282,7 @@ From the [[#Appendix]], we notice that
 > 而且这个结果还可以从另外一个地方得到互相验证：
 >
 > 1. 上面通篇的推导我们都是用的metric $\bar{v}_\pi$, 而在[[../concepts/PG metric#Summary|之前的章节]]中我们证明了另一个metric $\bar{r}_\pi = (1 - \gamma) \bar{v}_\pi$，也就是说如果用这个$\bar{r}_\pi$作为metric，那么我们的policy gradient就变成了$\nabla J(\theta) = \mu \nabla \pi @ q_\pi$（还是那句话这里是等号）；
-> 2. 如果假设我们很笨，一开始没有推出第二个metric，我们可以仍然只用metric $\bar{v}_\pi$进行思考，注意力放在$C=1/(1-\gamma)$上，$\gamma=0$所导致的结果就是我们只着眼于眼前的奖励（回想刚刚引入$\gamma$时的定义[[../concepts/return#Discounted return|discounted factor]]），注意到$\gamma=0$的metric $\bar{v}_\pi$和metric $\bar{r}_\pi$其实是一个式子的policy gradient
+> 2. 如果假设我们很笨，一开始没有推出第二个metric，我们可以仍然只用metric $\bar{v}_\pi$进行思考，注意力放在$C=1/(1-\gamma)$上，$\gamma=0$所导致的结果就是我们只着眼于眼前的奖励（回想刚刚引入$\gamma$时的定义[[../concepts/Concept return#Discounted return|discounted factor]]），注意到$\gamma=0$的metric $\bar{v}_\pi$和metric $\bar{r}_\pi$其实是一个式子的policy gradient
 >
 > 另外自己觉得Sutton书中13.3节的REINFORCE伪代码中在最后的梯度部分引入了$\gamma^t$这个是有问题的，这样的副作用导致Figure 13.1中的曲线中的$\alpha=2^{-13}$，这个值过于小了。在Exercise 13.2的答案中也提及了这里unclear，自己的猜测：由于没考虑常数C的影响导致了学习率需要设置得比较大($\gamma=0.99$的话，本来的alpha=0.1就得设成alpha=10才会有效果了，但一般大家都默认alpha<1)，所以他们才引入了$\gamma^t$这个因素 --> 正确做法应该是考虑C, 之后实践一下看看效果
 

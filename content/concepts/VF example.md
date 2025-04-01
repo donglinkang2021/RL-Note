@@ -1,3 +1,5 @@
+# Example of Value Function
+
 ## From table to function
 
 之前我们所有的state和action的值都是用表格来表示的。例如，state value:

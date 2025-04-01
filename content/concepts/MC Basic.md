@@ -1,6 +1,8 @@
+# Monte-Carlo Basic
+
 ## Convert policy iteration to be model-free
 
-[[policy iteration#Algorithm|Policy iteration]] has two steps:
+[[VI&PI policy iteration#Algorithm|Policy iteration]] has two steps:
 $$
 \begin{cases}
 \text{Policy evaluation:} &v_{\pi_k} = r_{\pi_k} + \gamma P_{\pi_k} v_{\pi_k} \\
@@ -36,7 +38,7 @@ $$
 > [!hint] MC Basic替代环境模型的core idea
 > when model is unavailable, we can use data(samples, experience)
 
-- starting from $(s, a)$, following policy $\pi_k$, generate an [[episode#^679b06|episode]]
+- starting from $(s, a)$, following policy $\pi_k$, generate an [[Concept episode#^679b06|episode]]
 - the return of this episode is $g(s,a)$, which is a sample of $G_t$ (suggest that $G_t$ is a random variable)
 - suppose we have a set of episodes $\{g^{(i)}(s,a)\}$, then we can estimate $q_{\pi_k}(s,a)$ by averaging the returns
   $$
@@ -90,7 +92,7 @@ $$
 ## Notes
 
 - MC Basic is a varient of policy iteration
-- model-free build on model-based policy iteration, neccessary to understand [[policy iteration]]
+- model-free build on model-based policy iteration, neccessary to understand [[VI&PI policy iteration|policy iteration]]
 - why MC Basic estimate action valuses instead of state values?
   - state values cannot improve policy directly
   - when models are unavailable, we should directly estimate action values

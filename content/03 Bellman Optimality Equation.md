@@ -1,3 +1,5 @@
+# 03 Bellman Optimality Equation
+
 - 👆A special case of Bellman equation
 - Two concepts: optimal policy $\pi^*$ & optimal state value
 
@@ -16,13 +18,13 @@ $$
 
 ## Outline
 
-- [[concepts/optimal policy|Optimal policy]]
-- [[concepts/Bellman Optimality Equation#Introduction|BOE: Introduction]]
-- [[concepts/Bellman Optimality Equation#Maximization on the right-hand side|BOE: Maximization on the right-hand side]]
-- [[concepts/Bellman Optimality Equation#Rewrite as v=f(v)|BOE: Rewrite as v=f(v)]]
+- [[concepts/BOE optimal policy|Optimal policy]]
+- [[concepts/BOE Bellman Optimality Equation#Introduction|BOE: Introduction]]
+- [[concepts/BOE Bellman Optimality Equation#Maximization on the right-hand side|BOE: Maximization on the right-hand side]]
+- [[concepts/BOE Bellman Optimality Equation#Rewrite as v=f(v)|BOE: Rewrite as v=f(v)]]
 - [[appendix/contraction_mapping_theorem|Contraction mapping theorem]]
-- [[concepts/Bellman Optimality Equation#Solution|BOE: Solution]]
-- [[concepts/Bellman Optimality Equation#Optimality|BOE: Optimality]]
+- [[concepts/BOE Bellman Optimality Equation#Solution|BOE: Solution]]
+- [[concepts/BOE Bellman Optimality Equation#Optimality|BOE: Optimality]]
 - [[#Analyzing optimal policies]]
 - [[#Summary]]
 

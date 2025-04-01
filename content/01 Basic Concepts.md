@@ -1,12 +1,14 @@
-- Concepts: 
-  - [[concepts/state|state]]
-  - [[concepts/action|action]]
-  - [[concepts/reward|reward]]
-  - [[concepts/return|return]]
-  - [[concepts/episode|episode]]
-  - [[concepts/policy|policy]]
+# 01 Basic Concepts
+
+- Concepts:
+  - [[concepts/Concept state|state]]
+  - [[concepts/Concept action|action]]
+  - [[concepts/Concept reward|reward]]
+  - [[concepts/Concept return|return]]
+  - [[concepts/Concept episode|episode]]
+  - [[concepts/Concept policy|policy]]
 - Grid-world example
-- [[concepts/Markov Decision Process|MDP]]
+- [[concepts/Concept Markov Decision Process|MDP]]
 
 ## A grid-world example
 

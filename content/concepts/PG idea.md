@@ -1,3 +1,5 @@
+# Idea of Policy Gradient
+
 ## Introduction
 
 > [!tldr] 启发

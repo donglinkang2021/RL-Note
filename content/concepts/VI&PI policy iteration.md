@@ -1,3 +1,5 @@
+# Policy Iteration
+
 Given a random initial policy $\pi_0$
 
 - Step 1: policy evaluation
@@ -15,7 +17,7 @@ Given a random initial policy $\pi_0$
 - Q1: how to calculate the state value of $\pi_k$? embed value iteration to calculate
 - Q2: why is $\pi_{k+1}$ better than $\pi_k$? because we get the max $v_{\pi_{k+1}}\ge v_{\pi_{k}}$
 - Q3: why such iterative algorithm reach optimal policy? because final the $v_{\pi_{k}}$ converges to $v_*$
-- Q4: what is the relationship between policy iteration and value iteration? see [[concepts/truncated policy iteration|Compare vi and pi]]
+- Q4: what is the relationship between policy iteration and value iteration? see [[VI&PI truncated policy iteration|Compare vi and pi]]
 
 ## Algorithm
 

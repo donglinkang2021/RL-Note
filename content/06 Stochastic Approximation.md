@@ -1,3 +1,5 @@
+# 06 Stochastic Approximation
+
 - **Gap**: from non-incremental to incremental
 - Mean estimation
 - Algorithms
@@ -12,8 +14,8 @@
 ## Outline
 
 1. [[concepts/SA example|Motivating example]]
-2. [[concepts/Robbins-Monro algorithm|Robbins-Monro algorithm]]
-3. [[concepts/Stochastic Gradient Descent|Stochastic Gradient Descent]]
+2. [[concepts/SA Robbins-Monro algorithm|Robbins-Monro algorithm]]
+3. [[concepts/SA Stochastic Gradient Descent|Stochastic Gradient Descent]]
 
 ## Summary
 

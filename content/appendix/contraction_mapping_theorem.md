@@ -1,3 +1,5 @@
+# Contraction Mapping Theorem
+
 $\color{blue}\text{Fixed point}$: $x\in X$ is a fixed point of $f: X\rightarrow X$ if
 
 $$

@@ -1,3 +1,5 @@
+# Stochasitc Gradient Descent(SGD)
+
 ## Algorithm
 
 Suppose we aim to solve the following optimization problem:
@@ -182,7 +184,7 @@ Suppose we would like to minimize $J(w) = \mathbb{E}[f(w,X)]$ given a set of ran
     $$
 
 > [!NOTE] Compare MBGD with BGD and SGD
-> 和之前的[[truncated policy iteration#Policy Iteration(PI) vs. Value Iteration(VI) vs. Trucated Policy Iteration(TPI)|PI>TPI>VI]]的比较非常像，我们的MBGD其实也是BGD和SGD的一种折中(BGD > MBGD > SGD)。BGD的计算量太大，SGD的计算量太小但随机性太大，MBGD则是在这两者之间，可以通过调整batch_size（也就是上面的m）来控制计算量。
+> 和之前的[[VI&PI truncated policy iteration#Policy Iteration(PI) vs. Value Iteration(VI) vs. Trucated Policy Iteration(TPI)|PI>TPI>VI]]的比较非常像，我们的MBGD其实也是BGD和SGD的一种折中(BGD > MBGD > SGD)。BGD的计算量太大，SGD的计算量太小但随机性太大，MBGD则是在这两者之间，可以通过调整batch_size（也就是上面的m）来控制计算量。
 >
 > - 和SGD(相当于batch_size=1)比较，MBGD拥有更少的随机性（更鲁棒），因为它是从一个batch中取平均，而不是单个样本
 > - 和BGD(相当于batch_size=n)比较，MBGD的计算量更小，因为它只用了一个batch的样本，而不是全部样本

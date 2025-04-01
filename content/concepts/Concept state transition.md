@@ -1,3 +1,5 @@
+# State transition
+
 Taking an action $\color{blue}a_2$, the agent move from one state to another.
 $$
 s_1 \overset{\color{blue}a_2}\longrightarrow s_2

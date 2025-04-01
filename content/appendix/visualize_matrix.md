@@ -1,3 +1,5 @@
+# Visualize Matrix
+
 ## Introduction
 
 这一节作为附录中的一节是有原因的，其原因就在于当时自己在复现赵老师的[[../concepts/VF state value#Illustrative examples|VF state value]]的代码时遇到一个问题：如何可视化一个2D的matrix？这个问题看似很简单，但自己在一开始时还真卡住了，自己最开始的可视化效果是类似这样的：

@@ -1,3 +1,5 @@
+# Proof of Deterministic Policy Gradient
+
 ## Notations
 
 Since the policy is deterministic,
@@ -30,7 +32,7 @@ $$
 
 > [!NOTE] Action value
 >
-> Remember the stochastic case: $v_\pi(s) = \mathbb{E}_{A\sim\pi}[q_\pi(s, A)]$, refer to [[../concepts/action value|action value]], because the action is sampled from the stochastic policy, and now the policy is deterministic (or one-hot), so the action is fixed. (the $\sum_a$ operation can be removed)
+> Remember the stochastic case: $v_\pi(s) = \mathbb{E}_{A\sim\pi}[q_\pi(s, A)]$, refer to [[../concepts/BE action value|action value]], because the action is sampled from the stochastic policy, and now the policy is deterministic (or one-hot), so the action is fixed. (the $\sum_a$ operation can be removed)
 
 ## Theorem of DPG
 

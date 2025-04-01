@@ -1,13 +1,15 @@
+# Markov Decision Process(MDP)
+
 Key elements of MDP
 
 - Sets(3个集合):
-  - [[state|State]]: the set of states $\mathcal{S}$
-  - [[action|Action]]: the set of actions $\mathcal{A}(s)$ is associated for state $s \in \mathcal{S}$
-  - [[reward|Reward]]: the set of rewards $\mathcal{R}(s,a)$
+  - [[Concept state|State]]: the set of states $\mathcal{S}$
+  - [[Concept action|Action]]: the set of actions $\mathcal{A}(s)$ is associated for state $s \in \mathcal{S}$
+  - [[Concept reward|Reward]]: the set of rewards $\mathcal{R}(s,a)$
 - Probability distribution(两个分布):
-  - [[state transition#^9591ea|state transition probability]]: $p(s'\mid s, a)$
-  - [[reward#^cf5875|reward probability]]: $p(r\mid s, a)$
-- [[policy#^0c440e|Policy]]: $\pi(a\mid s)$
+  - [[Concept state transition#^9591ea|state transition probability]]: $p(s'\mid s, a)$
+  - [[Concept reward#^cf5875|reward probability]]: $p(r\mid s, a)$
+- [[Concept policy#^0c440e|Policy]]: $\pi(a\mid s)$
 - Markov property: memoryless property
 
 $$

@@ -1,3 +1,5 @@
+# Monte-Carlo with Exploring Starts
+
 To make MC Basic efficient
 
 - $\color{blue}\text{visit}$: every time a state-action pair $(s,a)$ appears in an episode, we say that $(s,a)$ is a visit

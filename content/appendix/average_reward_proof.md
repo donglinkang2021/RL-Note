@@ -1,3 +1,5 @@
+# Proof of the average reward equation
+
 ## Question
 
 Prove the equation for the average reward of a policy $\pi$:

@@ -1,3 +1,5 @@
+# Probability & Matrix
+
 > [!tldr] 三条公式
 > $$
 > \begin{align*}

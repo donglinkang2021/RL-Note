@@ -1,3 +1,5 @@
+# Example of Stochastic Approximation
+
 ## Review
 
 Remember [[MC example#Law of large numbers|Law of large numbers]], the mean estimation problem:
@@ -81,7 +83,7 @@ $$
 
 - where $\frac{1}{k}$ is replaced by $\color{red}\alpha_k$
 - if $\{\alpha_k\}$ satisify some mild conditions, then $\lim_{k\to\infty}w_k = \mathbb{E}[X]$
-- this algorithm is a special SA algorithm, and also a special [[Stochastic Gradient Descent|SGD]] algorithm
+- this algorithm is a special SA algorithm, and also a special [[SA Stochastic Gradient Descent|SGD]] algorithm
 - in the next lecture, we will see [[07 Temporal-Difference Methods|TD]] have simliar (but more complex) form
 
 > [!NOTE] EMA和SGD的相似性
