@@ -9,6 +9,8 @@ export const sharedPageComponents: SharedLayout = {
   footer: Component.Footer({
     links: {
       GitHub: "https://github.com/donglinkang2021/",
+      Email: "mailto:donglinkang2021@163.com",
+      Home: "https://donglinkang2021.github.io/",
     },
   }),
 }

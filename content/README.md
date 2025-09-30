@@ -10,7 +10,7 @@
 - [x] 计划先对强化学习的各个概念打磨清楚（通过赵老师这门课为主，不懂的看Sutton圣经）
 - [x] 不断迭代这个项目 作为这个方向自己的一些理论理解
   - [x] 添加每个部分自己实现的代码
-- [ ] 以后遇到前沿的文章内容再一步一步考虑怎么加进来
+- [x] 以后遇到前沿的文章内容再一步一步考虑怎么加进来 -> 写了一个综述 [LLM Policy Gradient](https://donglinkang2021.github.io/files/202505-Survey-on-LLM-Policy-Gradient.pdf)
 
 ## References
 
